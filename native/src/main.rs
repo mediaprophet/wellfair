@@ -298,8 +298,13 @@ fn main() {
                 true,
                 1_763_999_000,
             );
+            let phone_kp =
+                wellfair_core_q42::qecp_identities::identity_qecp_keypair("did:webizen:person:alex-mercer");
+            let phone_sig = mesh
+                .sign_phone_elevation_with_keypair("ENV-SETTLE-01", &phone_kp)
+                .expect("signs phone elevation");
             let elevated = mesh
-                .elevate_permission_on_phone("ENV-SETTLE-01", "ed25519_ml_dsa_87_phone_cosign")
+                .elevate_permission_on_phone("ENV-SETTLE-01", phone_sig)
                 .expect("phone elevation");
             let hydrated = mesh.wake_workstation_and_drain_spool();
             println!(
@@ -322,13 +327,22 @@ fn main() {
                 plan.generated_qdp_dns_txt_record
             );
             let wsl = build_wsl2_linux_kernel_bridge_profile(true);
+            let reanchor_sig =
+                wellfair_core_q42::qecp_identities::sign_os_migration_reanchor_with_keypair(
+                    &phone_kp,
+                    "did:webizen:person:alex-mercer",
+                    4,
+                    3,
+                    2,
+                )
+                .expect("signs OS migration re-anchor");
             let cap = seal_windows_to_webizen_primary_os_migration_capsule(
                 "did:webizen:person:alex-mercer",
                 wsl.substrate_mode,
                 4,
                 3,
                 2,
-                "ed25519_ml_dsa_87_phone_cosign_primary_os_cutover_alex",
+                &reanchor_sig,
                 1_763_999_000,
             )
             .expect("primary os migration capsule");

@@ -22,6 +22,10 @@ use crate::domain_mail_and_sanctuary_importers::{q_hash_u64, NQuin48};
 use crate::qap_container_and_vibe_runtime::{
     align_up_64, compute_entry_digest32, compute_qap_checksum32, hex_encode, CBOR_LD_TAG,
 };
+use crate::qecp_identities::{
+    identity_qecp_keypair, sign_qecp_hex, QecpKeypair, QecpPublicKey, QecpSignatureEnvelope,
+    DOMAIN_WELLFAIR_QAR,
+};
 use serde::{Deserialize, Serialize};
 
 pub const QAR_MAGIC: [u8; 4] = *b"QAR\0";
@@ -88,6 +92,7 @@ pub struct EvidentiaryArchiveEntry {
     pub custodian_natural_person_did: String,
     pub supersession_reason: String,
     pub evidence_act_attestation: String,
+    pub custodian_qecp_public_key_hex: String,
     pub qecp_custodian_signature_hex: String,
 }
 
@@ -116,6 +121,7 @@ pub struct EvidenceActRecallCertificate {
     pub payload_digest_verified: bool,
     pub cumulative_chain_verified: bool,
     pub timestamps_chronology_verified: bool,
+    pub qecp_signature_verified: bool,
 }
 
 /// Deterministic cumulative chain-of-custody hash linking `prev_chain_hash`, `payload_digest_hex`,
@@ -188,6 +194,35 @@ impl QarEvidentiaryArchiver {
         author_did: &str,
         supersession_reason: &str,
     ) -> Result<RuntimeHistoricalLineageStub, String> {
+        let kp = identity_qecp_keypair(&self.custodian_natural_person_did);
+        self.supersede_and_archive_with_keypair(
+            &kp,
+            logical_artifact_id,
+            filename,
+            artifact_kind,
+            version_label,
+            historical_payload_bytes,
+            superseded_by_new_payload_bytes,
+            timestamps,
+            author_did,
+            supersession_reason,
+        )
+    }
+
+    #[allow(clippy::too_many_arguments)]
+    pub fn supersede_and_archive_with_keypair(
+        &mut self,
+        custodian_keypair: &QecpKeypair,
+        logical_artifact_id: &str,
+        filename: &str,
+        artifact_kind: &str,
+        version_label: &str,
+        historical_payload_bytes: Vec<u8>,
+        superseded_by_new_payload_bytes: &[u8],
+        timestamps: PreservedEvidentiaryTimestamps,
+        author_did: &str,
+        supersession_reason: &str,
+    ) -> Result<RuntimeHistoricalLineageStub, String> {
         timestamps.validate_chronology()?;
         if historical_payload_bytes.is_empty() {
             return Err("Cannot archive empty historical payload".to_string());
@@ -232,11 +267,13 @@ impl QarEvidentiaryArchiver {
             &payload_digest_hex[..8]
         );
 
-        let sig_hex = format!(
-            "ed25519_ml_dsa_87_qecp_qar_{}_{}",
-            &cumulative_chain_hash_hex[..16],
-            timestamps.archived_superseded_at_unix
-        );
+        let custodian_pk_hex = custodian_keypair.public_key().to_hex();
+        let sig_hex = sign_qecp_hex(
+            custodian_keypair,
+            DOMAIN_WELLFAIR_QAR,
+            &self.custodian_natural_person_did,
+            cumulative_chain_hash_hex.as_bytes(),
+        )?;
 
         let payload_len = historical_payload_bytes.len() as u64;
         let entry = EvidentiaryArchiveEntry {
@@ -246,7 +283,7 @@ impl QarEvidentiaryArchiver {
             artifact_kind: artifact_kind.to_string(),
             version_label: version_label.to_string(),
             version_sequence: seq,
-            offset: 0, // populated deterministically when sealing `.qar` bytes
+            offset: 0,
             length: payload_len,
             payload_digest_hex: payload_digest_hex.clone(),
             predecessor_version_digest_hex: predecessor_digest,
@@ -257,6 +294,7 @@ impl QarEvidentiaryArchiver {
             custodian_natural_person_did: self.custodian_natural_person_did.clone(),
             supersession_reason: supersession_reason.to_string(),
             evidence_act_attestation: EVIDENCE_ACT_STATUTORY_ATTESTATION.to_string(),
+            custodian_qecp_public_key_hex: custodian_pk_hex,
             qecp_custodian_signature_hex: sig_hex,
         };
 
@@ -450,6 +488,19 @@ impl<'a> QarContainerReader<'a> {
                     e.archive_entry_id
                 ));
             }
+            let custodian_pk = QecpPublicKey::from_hex(&e.custodian_qecp_public_key_hex)?;
+            let sig_env = QecpSignatureEnvelope::from_hex(&e.qecp_custodian_signature_hex)?;
+            if sig_env.signer_did != e.custodian_natural_person_did {
+                return Err(format!(
+                    "QAR entry '{}' custodian DID mismatch in QECP signature",
+                    e.archive_entry_id
+                ));
+            }
+            sig_env.verify_with_trusted_key(
+                DOMAIN_WELLFAIR_QAR,
+                e.cumulative_chain_hash_hex.as_bytes(),
+                &custodian_pk,
+            )?;
             prev_chain_hash = &e.cumulative_chain_hash_hex;
         }
         Ok(())
@@ -469,17 +520,32 @@ impl<'a> QarContainerReader<'a> {
             .clone();
 
         let start = entry.offset as usize;
-        let end = start + entry.length as usize;
-        let payload = self.bytes[start..end].to_vec();
-        let digest_ok = hex_encode(&compute_entry_digest32(&payload)) == entry.payload_digest_hex;
-        let chrono_ok = entry.timestamps.validate_chronology().is_ok();
+        let end = start.checked_add(entry.length as usize).ok_or("overflow")?;
+        let slice = self
+            .bytes
+            .get(start..end)
+            .ok_or_else(|| format!("Entry '{archive_entry_id}' out of bounds"))?;
+        if hex_encode(&compute_entry_digest32(slice)) != entry.payload_digest_hex {
+            return Err(format!(
+                "QAR recall failed: payload SHA-256 mismatch for '{archive_entry_id}'"
+            ));
+        }
+        entry.timestamps.validate_chronology()?;
+        let custodian_pk = QecpPublicKey::from_hex(&entry.custodian_qecp_public_key_hex)?;
+        let sig_env = QecpSignatureEnvelope::from_hex(&entry.qecp_custodian_signature_hex)?;
+        sig_env.verify_with_trusted_key(
+            DOMAIN_WELLFAIR_QAR,
+            entry.cumulative_chain_hash_hex.as_bytes(),
+            &custodian_pk,
+        )?;
 
         Ok(EvidenceActRecallCertificate {
             archive_entry: entry,
-            recalled_payload_bytes: payload,
-            payload_digest_verified: digest_ok,
+            recalled_payload_bytes: slice.to_vec(),
+            payload_digest_verified: true,
             cumulative_chain_verified: true,
-            timestamps_chronology_verified: chrono_ok,
+            timestamps_chronology_verified: true,
+            qecp_signature_verified: true,
         })
     }
 }

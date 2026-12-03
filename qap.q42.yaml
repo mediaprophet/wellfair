@@ -38,4 +38,4 @@ sentinel_capability_claims:
 vibe_entrypoints:
   main_module: "vibe/main.vibe"
   entrypoint_fn: "on_qap_activate"
-qecp_signature_hex: "ed25519_ml_dsa_87_qap_wellfair_0_0_41_sig"
+detached_signature_entry: "signatures/qecp.sig"

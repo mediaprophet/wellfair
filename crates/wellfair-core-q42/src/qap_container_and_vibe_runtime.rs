@@ -5,6 +5,10 @@
 //! and Zero-Compile Live `.vibe` Script Loader & Sanctuary Overlay Evaluator.
 
 use crate::domain_mail_and_sanctuary_importers::{q_hash_u64, NQuin48};
+use crate::qecp_identities::{
+    identity_qecp_keypair, sign_qecp_hex, QecpKeypair, QecpPublicKey, QecpSignatureEnvelope,
+    DOMAIN_WELLFAIR_QAP,
+};
 use poet_aether_ui::engine::ensure_invoked_capabilities_in_requires;
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
@@ -39,26 +43,39 @@ pub fn compute_qap_checksum32(bytes: &[u8]) -> u32 {
     (hash ^ (hash >> 32)) as u32
 }
 
-/// Computes a deterministic 256-bit (32-byte) multi-lane digest for an entry payload.
+/// Computes the FIPS 180-4 SHA-256 32-byte cryptographic digest for an entry payload.
 pub fn compute_entry_digest32(bytes: &[u8]) -> [u8; 32] {
-    let mut out = [0u8; 32];
-    for lane in 0..4u64 {
-        let mut h: u64 = 0xcbf29ce484222325 ^ lane.wrapping_mul(0x9e3779b97f4a7c15);
-        for &b in bytes {
-            h ^= b as u64;
-            h = h.wrapping_mul(0x100000001b3);
-        }
-        out[(lane as usize) * 8..((lane as usize) + 1) * 8].copy_from_slice(&h.to_le_bytes());
-    }
-    out
+    qap_format_core::compute_entry_digest32(bytes)
 }
 
 pub fn hex_encode(bytes: &[u8]) -> String {
-    let mut s = String::with_capacity(bytes.len() * 2);
-    for b in bytes {
-        s.push_str(&format!("{b:02x}"));
+    qap_format_core::hex_encode(bytes)
+}
+
+fn compute_wellfair_qap_signing_payload(
+    flags: u16,
+    non_sig_entries: &[(&str, &str, &[u8])],
+) -> Result<Vec<u8>, String> {
+    if !non_sig_entries
+        .iter()
+        .any(|(k, _, _)| *k == "manifest/qap.q42.yaml" || *k == "manifest/qap_manifest.cborld")
+    {
+        return Err("WellFair QAP signing payload requires manifest entry".to_string());
     }
-    s
+    let mut out = Vec::with_capacity(64 + non_sig_entries.len() * 64);
+    out.extend_from_slice(b"WELLFAIR-QAP-SIGNING-PAYLOAD-V1\0");
+    out.extend_from_slice(&QAP_VERSION.to_le_bytes());
+    out.extend_from_slice(&flags.to_le_bytes());
+    out.extend_from_slice(&(non_sig_entries.len() as u32).to_le_bytes());
+    for (key, kind, payload) in non_sig_entries {
+        out.extend_from_slice(&(key.len() as u32).to_le_bytes());
+        out.extend_from_slice(key.as_bytes());
+        out.extend_from_slice(&(kind.len() as u32).to_le_bytes());
+        out.extend_from_slice(kind.as_bytes());
+        out.extend_from_slice(&(payload.len() as u64).to_le_bytes());
+        out.extend_from_slice(&compute_entry_digest32(payload));
+    }
+    Ok(out)
 }
 
 /// Entry descriptor stored in the CBOR-LD index footer at the end of a `.qap` container.
@@ -179,6 +196,33 @@ impl QapContainerWriter {
         }
         self.pending.push((k, kind.into(), payload));
         Ok(())
+    }
+
+    /// Computes real SHA-256 digests over all pre-signature entries, signs with `keypair`,
+    /// embeds `signatures/qecp.sig`, and seals the 64-byte-aligned `.qap` container.
+    pub fn sign_and_build(
+        &mut self,
+        keypair: &QecpKeypair,
+        signer_did: &str,
+    ) -> Result<Vec<u8>, String> {
+        self.pending.retain(|(k, _, _)| k != "signatures/qecp.sig");
+        let flags = QAP_FLAG_ALIGN_64
+            | QAP_FLAG_SIGNED_QECP
+            | QAP_FLAG_CBOR_LD_MANIFEST
+            | QAP_FLAG_VIBE_ENTRYPOINT;
+        let refs: Vec<(&str, &str, &[u8])> = self
+            .pending
+            .iter()
+            .map(|(k, kind, p)| (k.as_str(), kind.as_str(), p.as_slice()))
+            .collect();
+        let signing_payload = compute_wellfair_qap_signing_payload(flags, &refs)?;
+        let env = keypair.sign_deterministic(DOMAIN_WELLFAIR_QAP, signer_did, &signing_payload)?;
+        self.add_entry(
+            "signatures/qecp.sig",
+            "qecp_detached_signature",
+            env.to_cbor_ld_bytes(),
+        )?;
+        self.build()
     }
 
     /// Seals all entries into a 64-byte-aligned `.qap` (`QAP\0` v1) byte buffer.
@@ -302,7 +346,50 @@ impl<'a> QapContainerReader<'a> {
             entries,
         };
         reader.verify_all_entries()?;
+        if (flags & QAP_FLAG_SIGNED_QECP) != 0 {
+            reader.verify_qecp_signature(None)?;
+        }
         Ok(reader)
+    }
+
+    pub fn verify_qecp_signature(
+        &self,
+        trusted_pk: Option<&QecpPublicKey>,
+    ) -> Result<QecpSignatureEnvelope, String> {
+        if (self.flags & QAP_FLAG_SIGNED_QECP) == 0 {
+            return Err("WellFair .qap container does not have QAP_FLAG_SIGNED_QECP set".into());
+        }
+        let sig_count = self
+            .entries
+            .iter()
+            .filter(|e| e.key == "signatures/qecp.sig" || e.kind == "qecp_detached_signature")
+            .count();
+        if sig_count != 1 {
+            return Err(format!(
+                "WellFair .qap container claiming QAP_FLAG_SIGNED_QECP must have exactly 1 signatures/qecp.sig entry (found {sig_count})"
+            ));
+        }
+        let sig_slice = self
+            .entry_slice("signatures/qecp.sig")
+            .ok_or_else(|| "Missing signatures/qecp.sig in WellFair .qap".to_string())?;
+        let mut non_sig = Vec::with_capacity(self.entries.len().saturating_sub(1));
+        for e in &self.entries {
+            if e.key == "signatures/qecp.sig" {
+                continue;
+            }
+            let slice = self
+                .entry_slice(&e.key)
+                .ok_or_else(|| format!("Missing entry slice '{}'", e.key))?;
+            non_sig.push((e.key.as_str(), e.kind.as_str(), slice));
+        }
+        let signing_payload = compute_wellfair_qap_signing_payload(self.flags, &non_sig)?;
+        let env = QecpSignatureEnvelope::from_bytes(sig_slice)?;
+        if let Some(pk) = trusted_pk {
+            env.verify_with_trusted_key(DOMAIN_WELLFAIR_QAP, &signing_payload, pk)?;
+        } else {
+            env.verify(DOMAIN_WELLFAIR_QAP, &signing_payload)?;
+        }
+        Ok(env)
     }
 
     /// Returns a zero-copy byte slice `[offset .. offset+length]` for `key`.
@@ -511,14 +598,23 @@ impl StagedQapPackageRecord {
         Ok(summary)
     }
 
-    /// Activates the staged `.qap` package after natural-person approval, minting its 48-byte
-    /// `NQuin48` Sentinel capability record and running the initial `.vibe` entrypoint.
+    /// Activates the staged `.qap` package after natural-person approval, fail-closed re-verifying
+    /// the hybrid QECP signature, minting its 48-byte `NQuin48` Sentinel capability record, and
+    /// running the initial `.vibe` entrypoint.
     pub fn activate_by_natural_person(&mut self, human_principal_did: &str) -> Result<NQuin48, String> {
+        self.activate_by_natural_person_with_trusted_key(human_principal_did, None)
+    }
+
+    pub fn activate_by_natural_person_with_trusted_key(
+        &mut self,
+        human_principal_did: &str,
+        trusted_pk: Option<&QecpPublicKey>,
+    ) -> Result<NQuin48, String> {
         if human_principal_did.trim().is_empty() {
             return Err("QAP activation requires a natural-person principal DID".to_string());
         }
-        // Verify container integrity before activation
-        let _reader = QapContainerReader::parse(&self.qap_bytes)?;
+        let reader = QapContainerReader::parse(&self.qap_bytes)?;
+        reader.verify_qecp_signature(trusted_pk)?;
 
         let app_hash = q_hash_u64(&self.descriptor.qap_id);
         let domain_hash = self
@@ -565,6 +661,15 @@ impl StagedQapPackageRecord {
 /// 4. `vibe/importers/samsung_watch.vibe` (hot-updatable Samsung Watch Sanctuary staging importer),
 /// 5. `ontologies/wellfair_clinical.q42` (`Q42\0` v4 `NQuin48` ontology volume).
 pub fn build_canonical_wellfair_qap_package() -> StagedQapPackageRecord {
+    let author_did = "did:webizen:person:timothy-holborn";
+    let keypair = identity_qecp_keypair(author_did);
+    let desc_sig_hex = sign_qecp_hex(
+        &keypair,
+        DOMAIN_WELLFAIR_QAP,
+        author_did,
+        b"urn:qualia:qap:wellfair:0.0.41|vibe/main.vibe|on_qap_activate",
+    )
+    .expect("signs wellfair descriptor metadata");
     let descriptor = QapYamlLdDescriptor {
         qap_id: "wellfair".to_string(),
         qap_kind: "CoreApplication".to_string(),
@@ -572,7 +677,7 @@ pub fn build_canonical_wellfair_qap_package() -> StagedQapPackageRecord {
         version: "0.0.41".to_string(),
         abi_version: "1.0".to_string(),
         license: "CC-BY-NC-ND-4.0 (PermissiveCommons-1.0)".to_string(),
-        author_did: "did:webizen:person:timothy-holborn".to_string(),
+        author_did: author_did.to_string(),
         qdp_domain: "wellfair.webizen.org".to_string(),
         did_git: "did:git:github.com/WebizenAI/wellfair".to_string(),
         max_sensitivity_clearance: "0x02".to_string(),
@@ -588,7 +693,7 @@ pub fn build_canonical_wellfair_qap_package() -> StagedQapPackageRecord {
         ],
         main_vibe_module: "vibe/main.vibe".to_string(),
         main_vibe_entrypoint_fn: "on_qap_activate".to_string(),
-        qecp_signature_hex: "ed25519_ml_dsa_87_qap_wellfair_0_0_41_sig".to_string(),
+        qecp_signature_hex: desc_sig_hex,
     };
 
     let yaml_str = descriptor.to_yaml_ld_q42_string();
@@ -656,7 +761,9 @@ effect fn transform_import_to_staging() {
         .add_entry("ontologies/wellfair_clinical.q42", "q42", q42_bytes)
         .unwrap();
 
-    let qap_bytes = writer.build().expect("builds valid .qap container");
+    let qap_bytes = writer
+        .sign_and_build(&keypair, author_did)
+        .expect("builds valid QECP-signed .qap container");
 
     StagedQapPackageRecord {
         staging_uri: SANCTUARY_QAP_STAGING_URI.to_string(),

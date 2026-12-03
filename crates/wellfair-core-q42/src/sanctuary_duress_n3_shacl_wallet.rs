@@ -7,9 +7,10 @@
 
 use crate::biophysical_rppg_telehealth::CameraRppgAndRespirationReading;
 use crate::pharmacokinetics_meds_diet_anatomy::PharmacokineticOdeCurve;
+use crate::qecp_identities::sha256_hex;
 use poet_aether_ui::investigation_link_analysis::InstrumentAuthorRole;
 use poet_aether_ui::wordnet_q42_ontology::{
-    compile_ontology_to_q42_pack, deterministic_digest_hex, CompiledQ42OntologyArtifact,
+    compile_ontology_to_q42_pack, CompiledQ42OntologyArtifact,
 };
 use serde::{Deserialize, Serialize};
 
@@ -67,9 +68,9 @@ impl Default for SanctuaryDuressVault {
 impl SanctuaryDuressVault {
     pub fn new_with_pins(principal_did: &str, normal_pin: &str, duress_pin: &str) -> Self {
         let normal_pin_hash_hex =
-            deterministic_digest_hex(format!("SANCTUARY-NORMAL|{principal_did}|{normal_pin}").as_bytes());
+            sha256_hex(format!("SANCTUARY-NORMAL|{principal_did}|{normal_pin}").as_bytes());
         let duress_decoy_pin_hash_hex =
-            deterministic_digest_hex(format!("SANCTUARY-DURESS|{principal_did}|{duress_pin}").as_bytes());
+            sha256_hex(format!("SANCTUARY-DURESS|{principal_did}|{duress_pin}").as_bytes());
 
         let true_sanctuary_entries = vec![
             SanctuaryJournalEntry {
@@ -78,7 +79,7 @@ impl SanctuaryDuressVault {
                 timestamp_iso: "2026-10-14T09:05:00Z".into(),
                 content: "Submitted clinical psychologist ADHD (DOID:1094) & PTSD (DOID:2055) attestation and GP summary to housing/welfare agency with signed delivery receipt.".into(),
                 author_role: InstrumentAuthorRole::PrincipalSelfAuthored,
-                commitment_digest_hex: deterministic_digest_hex(b"SANC-001|2026-10-14T09:05:00Z"),
+                commitment_digest_hex: sha256_hex(b"SANC-001|2026-10-14T09:05:00Z"),
                 ots_qecp_anchor: "qecp://ots/bitcoin-block-865420-merkle-root".into(),
             },
             SanctuaryJournalEntry {
@@ -87,7 +88,7 @@ impl SanctuaryDuressVault {
                 timestamp_iso: "2026-10-22T17:00:00Z".into(),
                 content: "Agency's 22 October form letter claiming 'no documentation on file' indicates administrative failure to check the 14 October clinical intake queue (breach of cml:DutyOfInquiry).".into(),
                 author_role: InstrumentAuthorRole::PrincipalSelfAuthored,
-                commitment_digest_hex: deterministic_digest_hex(b"SANC-002|2026-10-22T17:00:00Z"),
+                commitment_digest_hex: sha256_hex(b"SANC-002|2026-10-22T17:00:00Z"),
                 ots_qecp_anchor: "qecp://ots/bitcoin-block-866110-merkle-root".into(),
             },
         ];
@@ -99,7 +100,7 @@ impl SanctuaryDuressVault {
                 timestamp_iso: "2026-10-20T08:00:00Z".into(),
                 content: "Morning walk completed: 6,500 steps, 2.1L water intake goal met.".into(),
                 author_role: InstrumentAuthorRole::PrincipalSelfAuthored,
-                commitment_digest_hex: deterministic_digest_hex(b"DECOY-101"),
+                commitment_digest_hex: sha256_hex(b"DECOY-101"),
                 ots_qecp_anchor: "local-fitness-note".into(),
             },
         ];
@@ -119,10 +120,10 @@ impl SanctuaryDuressVault {
     /// If the Duress PIN is entered, transitions to `DuressDecoyCoverActive` and silently freezes
     /// all online specialist leases without displaying any alarm to a coercing observer.
     pub fn unlock_with_pin(&mut self, entered_pin: &str) -> SanctuaryUnlockPosture {
-        let try_normal = deterministic_digest_hex(
+        let try_normal = sha256_hex(
             format!("SANCTUARY-NORMAL|{}|{}", self.principal_did, entered_pin).as_bytes(),
         );
-        let try_duress = deterministic_digest_hex(
+        let try_duress = sha256_hex(
             format!("SANCTUARY-DURESS|{}|{}", self.principal_did, entered_pin).as_bytes(),
         );
 
@@ -383,7 +384,7 @@ pub fn builtin_confidential_vouchers() -> Vec<ConfidentialWelfareVoucher> {
             amount_cents: 85_000,
             currency: "AUD".into(),
             odrl_policy_iri: "https://ns.webcivics.net/odrl#SanctuaryHousingSupport".into(),
-            nym_mixnet_unlinkable_proof_hex: deterministic_digest_hex(b"HCW-VOUCH-2026-01|NYM-SURB"),
+            nym_mixnet_unlinkable_proof_hex: sha256_hex(b"HCW-VOUCH-2026-01|NYM-SURB"),
             redeemed: false,
         },
         ConfidentialWelfareVoucher {
@@ -392,7 +393,7 @@ pub fn builtin_confidential_vouchers() -> Vec<ConfidentialWelfareVoucher> {
             amount_cents: 24_000,
             currency: "AUD".into(),
             odrl_policy_iri: "https://ns.webcivics.net/odrl#ClinicalCareAllocation".into(),
-            nym_mixnet_unlinkable_proof_hex: deterministic_digest_hex(b"HCW-VOUCH-2026-02|NYM-SURB"),
+            nym_mixnet_unlinkable_proof_hex: sha256_hex(b"HCW-VOUCH-2026-02|NYM-SURB"),
             redeemed: false,
         },
     ]

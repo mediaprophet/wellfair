@@ -9,6 +9,7 @@ resolver = "2"
 [workspace.dependencies]
 serde = { version = "1.0.228", features = ["derive"] }
 serde_json = "1.0.150"
+qap-format-core = { path = "../qap-compiler/crates/qap-format-core" }
 aether = { path = "../Aether/packages/aether", default-features = false, features = ["macro", "html", "signals", "hooks"] }
 aether-native = { path = "../Aether/packages/native", default-features = false, features = ["vello-cpu-softbuffer", "system-fonts", "data-uri", "clipboard", "accessibility"] }
 poet-aether-ui = { path = "../poet/crates/poet-aether-ui" }
@@ -32,6 +33,12 @@ etalon-wgsl-forge = { path = "../etalon/crates/etalon-wgsl-forge" }
 vibescript-abi = { path = "../qualiaDB/crates/vibescript-abi" }
 
 # Canonical Webizen Debian native Cargo profiles (PLAN-WEBIZEN-DEBIAN-NATIVE-PROFILES-2026-11-26).
+[profile.dev.package.fips204]
+opt-level = 2
+
+[profile.dev.package.curve25519-dalek]
+opt-level = 2
+
 [profile.webizen-host]
 inherits = "release"
 opt-level = 3

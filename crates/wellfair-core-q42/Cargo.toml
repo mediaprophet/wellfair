@@ -9,5 +9,6 @@ description = "WellFair Core Q42 Engine — Chrominance/POS Camera rPPG & Livene
 [dependencies]
 serde = { workspace = true }
 serde_json = { workspace = true }
+qap-format-core = { workspace = true }
 poet-aether-ui = { workspace = true }
 vibe = { workspace = true }

@@ -5,13 +5,18 @@
 
 pub mod biophysical_rppg_telehealth;
 pub mod civics_au_human_rights_observatory;
-pub mod domain_mail_and_sanctuary_importers;
-pub mod evidence_interchange_directory_fiduciary;
 pub mod evidentiary_cold_archiver_qar;
-pub mod household_family_village_vps;
+pub mod fiduciary_directory;
+pub mod household_vps;
 pub mod pharmacokinetics_meds_diet_anatomy;
 pub mod qap_container_and_vibe_runtime;
+pub mod qecp_identities;
 pub mod sanctuary_duress_n3_shacl_wallet;
+pub mod sanctuary_ingest;
+
+pub use fiduciary_directory as evidence_interchange_directory_fiduciary;
+pub use household_vps as household_family_village_vps;
+pub use sanctuary_ingest as domain_mail_and_sanctuary_importers;
 
 #[cfg(test)]
 mod tests {
@@ -216,9 +221,14 @@ mod tests {
         assert_eq!(&pkg.qap_bytes[0..4], &QAP_MAGIC);
         assert_eq!(pkg.qap_bytes.len() % QAP_ENTRY_ALIGN, 0);
 
-        // 1. Zero-copy parse and entry alignment verification
+        // 1. Zero-copy parse and entry alignment + QECP hybrid verification
         let reader = QapContainerReader::parse(&pkg.qap_bytes).expect("valid .qap container");
-        assert_eq!(reader.entries.len(), 5);
+        assert_eq!(reader.entries.len(), 6);
+        assert!(reader.verify_qecp_signature(None).is_ok());
+        let wrong_kp = crate::qecp_identities::QecpKeypair::generate().unwrap();
+        assert!(reader
+            .verify_qecp_signature(Some(wrong_kp.public_key()))
+            .is_err());
         for e in &reader.entries {
             assert_eq!(e.offset as usize % QAP_ENTRY_ALIGN, 0);
         }
@@ -364,6 +374,16 @@ effect fn on_qap_activate() {
             .evidence_informatics
             .evidence_receipt_quin
             .verify_parity());
+        assert!(artifact
+            .evidence_informatics
+            .verify_intake_signature()
+            .is_ok());
+        let mut tampered_env = artifact.evidence_informatics.clone();
+        tampered_env.content_digest_hex.replace_range(0..2, "00");
+        if tampered_env.content_digest_hex == artifact.evidence_informatics.content_digest_hex {
+            tampered_env.content_digest_hex.replace_range(0..2, "ff");
+        }
+        assert!(tampered_env.verify_intake_signature().is_err());
         assert_eq!(artifact.permitted_qap_consumers.len(), 6);
 
         // 2. Verify ns.webcivics.net Values Credentials enforce values:HumanOnly reading (blocking corporate capture)
@@ -487,5 +507,21 @@ effect fn on_qap_activate() {
             now_unix,
         );
         assert!(!personal_blocked.permitted);
+
+        // Forging 1 byte on Doctor's AHPRA qualification QECP signature must block access fail-closed
+        let mut forged_doctor = doctor.clone();
+        forged_doctor.qualifications[0]
+            .issuer_signature_hex
+            .replace_range(0..2, "00");
+        let forged_decision = evaluate_cross_qap_fiduciary_and_jurisdictional_access(
+            &artifact,
+            QapAppConsumer::WellFairSanctuary,
+            &forged_doctor,
+            &conns[0],
+            &jur_vic,
+            false,
+            now_unix,
+        );
+        assert!(!forged_decision.permitted);
     }
 }

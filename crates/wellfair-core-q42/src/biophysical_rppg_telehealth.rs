@@ -8,7 +8,7 @@
 //! Copyright (c) 2026 Timothy Charles Holborn. All rights reserved.
 //! License: CC BY-NC-ND 4.0.
 
-use poet_aether_ui::wordnet_q42_ontology::deterministic_digest_hex;
+use crate::qecp_identities::sha256_hex;
 use serde::{Deserialize, Serialize};
 use std::f64::consts::PI;
 
@@ -437,7 +437,7 @@ impl TelehealthSessionState {
             shared_liveness_verified,
             shared_f0_pitch_hz
         );
-        let frame_hash_hex = deterministic_digest_hex(canonical.as_bytes());
+        let frame_hash_hex = sha256_hex(canonical.as_bytes());
 
         if self.consent.record_cml_rdfa_transcript {
             self.cml_rdfa_transcript_entries.push(format!(
