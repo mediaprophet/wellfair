@@ -20,7 +20,19 @@ blitz-traits = { path = "../Aether/vendor/blitz/blitz-traits" }
 blitz-dom = { path = "../Aether/vendor/blitz/blitz-dom" }
 
 [patch."https://github.com/mediaprophet/etalon.git"]
+naga = { path = "../etalon/naga" }
+naga-types = { path = "../etalon/naga-types" }
 etalon = { path = "../etalon/etalon" }
+etalon-hal = { path = "../etalon/etalon-hal" }
+etalon-core = { path = "../etalon/etalon-core" }
+etalon-types = { path = "../etalon/etalon-types" }
+etalon-sync = { path = "../etalon/etalon-sync" }
+etalon-naga-bridge = { path = "../etalon/etalon-naga-bridge" }
+etalon-core-deps-apple = { path = "../etalon/etalon-core/platform-deps/apple" }
+etalon-core-deps-emscripten = { path = "../etalon/etalon-core/platform-deps/emscripten" }
+etalon-core-deps-linux-android-bsd = { path = "../etalon/etalon-core/platform-deps/linux-android-bsd" }
+etalon-core-deps-wasm = { path = "../etalon/etalon-core/platform-deps/wasm" }
+etalon-core-deps-windows = { path = "../etalon/etalon-core/platform-deps/windows" }
 etalon-render = { path = "../etalon/crates/etalon-render" }
 etalon-vibe = { path = "../etalon/crates/etalon-vibe" }
 etalon-nquin = { path = "../etalon/crates/etalon-nquin" }
@@ -28,6 +40,8 @@ etalon-resources = { path = "../etalon/crates/etalon-resources" }
 etalon-sense-core = { path = "../etalon/crates/etalon-sense-core" }
 etalon-signal = { path = "../etalon/crates/etalon-signal" }
 etalon-wgsl-forge = { path = "../etalon/crates/etalon-wgsl-forge" }
+etalon-tensor = { path = "../etalon/crates/etalon-tensor" }
+etalon-wasm = { path = "../etalon/crates/etalon-wasm" }
 
 [patch."https://github.com/mediaprophet/vibe-script.git"]
 vibescript-abi = { path = "../qualiaDB/crates/vibescript-abi" }

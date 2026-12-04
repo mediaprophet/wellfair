@@ -1,0 +1,3027 @@
+{
+  "schema": "wellfair.anatomy-atlas-master-ledger/v1",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC-BY-NC-ND-4.0",
+  "clean_title_policy": "First-party NIH/NLM Visible Human Public-Domain seed + open-weight Colab compute; zero third-party ShareAlike or encumbered mesh derivatives; 100% offline zero-outbound-network resolution.",
+  "anti_race_norming_policy": "Continuous global SSM + ITA chromophore bed decoupled from morphs + multi-lineage union with direct-measurement supremacy.",
+  "total_packets": 120,
+  "systems_covered": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11"
+  ],
+  "system_packet_counts": {
+    "S01": 14,
+    "S02": 12,
+    "S03": 11,
+    "S04": 8,
+    "S05": 14,
+    "S06": 9,
+    "S07": 9,
+    "S08": 13,
+    "S09": 7,
+    "S10": 14,
+    "S11": 9
+  },
+  "packets": [
+    {
+      "packet_id": "AT-WP-001",
+      "system_id": "S01",
+      "title": "Cranial Vault, Calvaria & Named Cranial Sutures",
+      "fma_uberon_roots": [
+        "FMA:52800",
+        "UBERON:0001674"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-002",
+      "system_id": "S01",
+      "title": "Skull-Base Foramina, Canals, Fissures & Conduit Topology",
+      "fma_uberon_roots": [
+        "FMA:53138",
+        "UBERON:0001677"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-003",
+      "system_id": "S01",
+      "title": "Facial Skeleton, Maxilla, Zygoma, Mandible & TMJ Capsule",
+      "fma_uberon_roots": [
+        "FMA:52748",
+        "UBERON:0001684"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-004",
+      "system_id": "S01",
+      "title": "Auditory Ossicles (Malleus, Incus, Stapes) & Hyoid Bone",
+      "fma_uberon_roots": [
+        "FMA:52750",
+        "UBERON:0001686"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-005",
+      "system_id": "S01",
+      "title": "Adult 32-Tooth Dentition (Enamel, Dentin, Pulp, Periodontal Ligament)",
+      "fma_uberon_roots": [
+        "FMA:12516",
+        "UBERON:0001091"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-006",
+      "system_id": "S01",
+      "title": "Deciduous 20-Tooth Dentition & Ontogenetic Eruption Sequence",
+      "fma_uberon_roots": [
+        "FMA:75152",
+        "UBERON:0007111"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-007",
+      "system_id": "S01",
+      "title": "Cervical, Thoracic & Lumbar Vertebrae + Intervertebral Discs",
+      "fma_uberon_roots": [
+        "FMA:9914",
+        "UBERON:0001130"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-008",
+      "system_id": "S01",
+      "title": "Sacrum, Coccyx, Pelvic Girdle & Non-Eurocentric Obstetric Inlet/Outlet",
+      "fma_uberon_roots": [
+        "FMA:16578",
+        "UBERON:0001271"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-009",
+      "system_id": "S01",
+      "title": "Thoracic Ribcage, Sternum, Costal Cartilages & Joint Capsules",
+      "fma_uberon_roots": [
+        "FMA:7480",
+        "UBERON:0002228"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-010",
+      "system_id": "S01",
+      "title": "Pectoral Girdle, Glenohumeral Labrum & Ligamentous Restraints",
+      "fma_uberon_roots": [
+        "FMA:23217",
+        "UBERON:0001421"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-011",
+      "system_id": "S01",
+      "title": "Humerus, Radius, Ulna & Radioulnar Interosseous Membrane",
+      "fma_uberon_roots": [
+        "FMA:24890",
+        "UBERON:0001440"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-012",
+      "system_id": "S01",
+      "title": "Carpals, Metacarpals, Phalanges & Sesamoid Ossicles (Hand 27 Bones)",
+      "fma_uberon_roots": [
+        "FMA:24922",
+        "UBERON:0001442"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-013",
+      "system_id": "S01",
+      "title": "Femur, Patella, Tibia, Fibula, Menisci & Cruciate Knee Ligaments",
+      "fma_uberon_roots": [
+        "FMA:24474",
+        "UBERON:0001443"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-014",
+      "system_id": "S01",
+      "title": "Tarsals, Metatarsals, Phalanges & Plantar Arch Ligaments (Foot 26 Bones)",
+      "fma_uberon_roots": [
+        "FMA:24492",
+        "UBERON:0001445"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-015",
+      "system_id": "S02",
+      "title": "Craniofacial Expression Muscles & Epicranial Aponeurosis",
+      "fma_uberon_roots": [
+        "FMA:46750",
+        "UBERON:0001577"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-016",
+      "system_id": "S02",
+      "title": "Mastication Muscles, Temporalis Fascia & Supra/Infrahyoid Groups",
+      "fma_uberon_roots": [
+        "FMA:48996",
+        "UBERON:0003679"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-017",
+      "system_id": "S02",
+      "title": "Extraocular Six-Muscle Set & Trochlea Retinacular Pulley",
+      "fma_uberon_roots": [
+        "FMA:49033",
+        "UBERON:0001601"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-018",
+      "system_id": "S02",
+      "title": "Pharyngeal Constrictors, Laryngeal Intrinsics & Lingual Musculature",
+      "fma_uberon_roots": [
+        "FMA:46616",
+        "UBERON:0001576"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-019",
+      "system_id": "S02",
+      "title": "Deep Intrinsic Spinal Erector Spinae, Transversospinalis & Suboccipitals",
+      "fma_uberon_roots": [
+        "FMA:22680",
+        "UBERON:0004459"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-020",
+      "system_id": "S02",
+      "title": "Thoracic Intercostals, Diaphragm Dome & Respiratory Mechanics",
+      "fma_uberon_roots": [
+        "FMA:13295",
+        "UBERON:0001103"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-021",
+      "system_id": "S02",
+      "title": "Anterolateral Abdominal Wall, Rectus Sheath & Inguinal Canal",
+      "fma_uberon_roots": [
+        "FMA:9619",
+        "UBERON:0003681"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-022",
+      "system_id": "S02",
+      "title": "Pelvic Floor Levator Ani, Coccygeus & Urogenital Diaphragm",
+      "fma_uberon_roots": [
+        "FMA:21520",
+        "UBERON:0001323"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-023",
+      "system_id": "S02",
+      "title": "Rotator Cuff, Scapular Stabilizers & Barycentric UV Enthesis Footprints",
+      "fma_uberon_roots": [
+        "FMA:37371",
+        "UBERON:0001482"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-024",
+      "system_id": "S02",
+      "title": "Brachial/Antebrachial Compartments & Carpal Tunnel Flexor Retinaculum",
+      "fma_uberon_roots": [
+        "FMA:38494",
+        "UBERON:0001484"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-025",
+      "system_id": "S02",
+      "title": "Intrinsic Hand Thenar/Hypothenar/Lumbrical Compartments & Pulleys",
+      "fma_uberon_roots": [
+        "FMA:42388",
+        "UBERON:0001496"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-026",
+      "system_id": "S02",
+      "title": "Gluteal, Thigh, Crural, Intrinsic Foot Compartments & Ankle Retinacula",
+      "fma_uberon_roots": [
+        "FMA:50205",
+        "UBERON:0001384"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-027",
+      "system_id": "S03",
+      "title": "Fibrous/Serous Pericardial Sac & Cavity SDF Containment",
+      "fma_uberon_roots": [
+        "FMA:9869",
+        "UBERON:0002407"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-028",
+      "system_id": "S03",
+      "title": "Four Cardiac Chambers, Myocardial Fiber Spirals & Interatrial/Ventricular Septa",
+      "fma_uberon_roots": [
+        "FMA:7088",
+        "UBERON:0000948"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-029",
+      "system_id": "S03",
+      "title": "Mitral, Tricuspid, Aortic & Pulmonary Valve Annuli, Cusps & Chordae Tendineae",
+      "fma_uberon_roots": [
+        "FMA:7110",
+        "UBERON:0000946"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-030",
+      "system_id": "S03",
+      "title": "Sinoatrial, Atrioventricular & His-Purkinje Conduction Tree (.emf v4)",
+      "fma_uberon_roots": [
+        "FMA:9477",
+        "UBERON:0002350"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-031",
+      "system_id": "S03",
+      "title": "Left/Right Coronary Arterial & Cardiac Venous Sinus Trees",
+      "fma_uberon_roots": [
+        "FMA:49893",
+        "UBERON:0001621"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-032",
+      "system_id": "S03",
+      "title": "Aortic Arch, Thoracic/Abdominal Aorta & Segmental Visceral Trunks",
+      "fma_uberon_roots": [
+        "FMA:3734",
+        "UBERON:0000947"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-033",
+      "system_id": "S03",
+      "title": "Circle of Willis Anastomoses, Carotid/Vertebral & Dural Venous Sinuses",
+      "fma_uberon_roots": [
+        "FMA:50541",
+        "UBERON:0003709"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-034",
+      "system_id": "S03",
+      "title": "Cervicobrachial & Upper-Limb Arterial/Venous Trees",
+      "fma_uberon_roots": [
+        "FMA:22687",
+        "UBERON:0001533"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-035",
+      "system_id": "S03",
+      "title": "Coeliac, Mesenteric & Hepatic Portal Venous Anastomoses",
+      "fma_uberon_roots": [
+        "FMA:14338",
+        "UBERON:0002017"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-036",
+      "system_id": "S03",
+      "title": "Pelvic Iliac & Lower-Limb Arterial/Venous Trees + Venous Valves",
+      "fma_uberon_roots": [
+        "FMA:14753",
+        "UBERON:0001317"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-037",
+      "system_id": "S03",
+      "title": "Microcirculatory Capillary Beds & rPPG Hemodynamic Pulse-Wave Lattice",
+      "fma_uberon_roots": [
+        "FMA:63194",
+        "UBERON:0001982"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile B",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-038",
+      "system_id": "S04",
+      "title": "Thoracic Duct, Cisterna Chyli & Right Lymphatic Duct",
+      "fma_uberon_roots": [
+        "FMA:5031",
+        "UBERON:0001631"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-039",
+      "system_id": "S04",
+      "title": "Cervical Lymphatic Chains & Waldeyer's Tonsillar Ring",
+      "fma_uberon_roots": [
+        "FMA:14222",
+        "UBERON:0002373"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-040",
+      "system_id": "S04",
+      "title": "Axillary, Thoracic & Mediastinal Lymph Node Stations",
+      "fma_uberon_roots": [
+        "FMA:5034",
+        "UBERON:0002509"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-041",
+      "system_id": "S04",
+      "title": "Thymus Cortex/Medulla & Age-Indexed Involution Trajectory",
+      "fma_uberon_roots": [
+        "FMA:9607",
+        "UBERON:0002370"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-042",
+      "system_id": "S04",
+      "title": "Spleen White/Red Pulp, Trabeculae & Peritoneal Ligaments",
+      "fma_uberon_roots": [
+        "FMA:7196",
+        "UBERON:0002106"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-043",
+      "system_id": "S04",
+      "title": "Mesenteric, Para-Aortic, Pelvic & Inguinal Lymph Node Chains",
+      "fma_uberon_roots": [
+        "FMA:12797",
+        "UBERON:0002509"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-044",
+      "system_id": "S04",
+      "title": "MALT, Ileal Peyer's Patches & Vermiform Appendix Lymphoid Tissue",
+      "fma_uberon_roots": [
+        "FMA:14542",
+        "UBERON:0001211"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-045",
+      "system_id": "S04",
+      "title": "Red/Yellow Bone Marrow Hematopoietic & HLA/MHC Bio2RDF Spine",
+      "fma_uberon_roots": [
+        "FMA:9608",
+        "UBERON:0002371"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile B",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-046",
+      "system_id": "S05",
+      "title": "Cerebral Cortex Lobes, Gyri/Sulci & Brodmann/Functional Parcels",
+      "fma_uberon_roots": [
+        "FMA:61830",
+        "UBERON:0000956"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-047",
+      "system_id": "S05",
+      "title": "Corpus Callosum & Commissural/Projection/Association White-Matter Tracts",
+      "fma_uberon_roots": [
+        "FMA:86464",
+        "UBERON:0002336"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-048",
+      "system_id": "S05",
+      "title": "Basal Ganglia, Thalamus, Hypothalamus & Infundibular Pituitary Stalk",
+      "fma_uberon_roots": [
+        "FMA:62000",
+        "UBERON:0001898"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-049",
+      "system_id": "S05",
+      "title": "Brainstem Midbrain, Pons & Medulla Oblongata Cranial Nuclei",
+      "fma_uberon_roots": [
+        "FMA:79876",
+        "UBERON:0002298"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-050",
+      "system_id": "S05",
+      "title": "Cerebellum Hemispheres, Vermis, Peduncles & Deep Nuclei",
+      "fma_uberon_roots": [
+        "FMA:67944",
+        "UBERON:0002037"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-051",
+      "system_id": "S05",
+      "title": "Ventricular System, Choroid Plexus & CSF/Glymphatic Flow Spaces",
+      "fma_uberon_roots": [
+        "FMA:61857",
+        "UBERON:0005282"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-052",
+      "system_id": "S05",
+      "title": "Cranial & Spinal 3-Layer Meninges (Dura, Arachnoid, Pia Mater)",
+      "fma_uberon_roots": [
+        "FMA:9589",
+        "UBERON:0002360"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-053",
+      "system_id": "S05",
+      "title": "Spinal Cord Cervical/Thoracic/Lumbar/Sacral Segments & Cauda Equina",
+      "fma_uberon_roots": [
+        "FMA:7647",
+        "UBERON:0002240"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-054",
+      "system_id": "S05",
+      "title": "Cranial Nerves CN I-VI (Olfactory through Abducens) & Foramina Routing",
+      "fma_uberon_roots": [
+        "FMA:50861",
+        "UBERON:0001785"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-055",
+      "system_id": "S05",
+      "title": "Cranial Nerves CN VII-XII (Facial through Hypoglossal) & Vagal Trunks",
+      "fma_uberon_roots": [
+        "FMA:50868",
+        "UBERON:0001785"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-056",
+      "system_id": "S05",
+      "title": "Cervical & Brachial Plexuses (31 Spinal Nerve Roots Upper Division)",
+      "fma_uberon_roots": [
+        "FMA:5906",
+        "UBERON:0001814"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-057",
+      "system_id": "S05",
+      "title": "Lumbar, Sacral & Pudendal Plexuses (Sciatic/Femoral/Pelvic Pathways)",
+      "fma_uberon_roots": [
+        "FMA:5907",
+        "UBERON:0001815"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-058",
+      "system_id": "S05",
+      "title": "Sympathetic Chain Ganglia & Craniosacral Parasympathetic Autonomic Tree",
+      "fma_uberon_roots": [
+        "FMA:9906",
+        "UBERON:0002410"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile B",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-059",
+      "system_id": "S05",
+      "title": "Enteric Nervous System (Myenteric Auerbach & Submucosal Meissner Plexuses)",
+      "fma_uberon_roots": [
+        "FMA:84049",
+        "UBERON:0002005"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile B",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-060",
+      "system_id": "S06",
+      "title": "Ocular Cornea, Sclera, Anterior/Posterior Chambers & Trabecular Meshwork",
+      "fma_uberon_roots": [
+        "FMA:54448",
+        "UBERON:0000964"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-061",
+      "system_id": "S06",
+      "title": "Iris, Ciliary Body, Zonular Fibers & Accommodative Crystalline Lens",
+      "fma_uberon_roots": [
+        "FMA:58235",
+        "UBERON:0000965"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-062",
+      "system_id": "S06",
+      "title": "Multi-Layer Retina, Macula Lutea, Fovea Centralis & Optic Nerve Head",
+      "fma_uberon_roots": [
+        "FMA:58301",
+        "UBERON:0000966"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-063",
+      "system_id": "S06",
+      "title": "Orbital Fat Pad, Optic Nerve Meningeal Sheath & Lacrimal Apparatus",
+      "fma_uberon_roots": [
+        "FMA:53074",
+        "UBERON:0001817"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-064",
+      "system_id": "S06",
+      "title": "External Ear Auricle, External Acoustic Meatus & Tympanic Membrane",
+      "fma_uberon_roots": [
+        "FMA:52781",
+        "UBERON:0001691"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-065",
+      "system_id": "S06",
+      "title": "Middle-Ear Tympanic Cavity, Eustachian Tube & Tensor/Stapedius Anchors",
+      "fma_uberon_roots": [
+        "FMA:56513",
+        "UBERON:0001756"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-066",
+      "system_id": "S06",
+      "title": "Inner-Ear Bony/Membranous Cochlea, Organ of Corti & Spiral Ganglion",
+      "fma_uberon_roots": [
+        "FMA:60201",
+        "UBERON:0001844"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-067",
+      "system_id": "S06",
+      "title": "Vestibular Utricle, Saccule & Three Orthogonal Semicircular Canals",
+      "fma_uberon_roots": [
+        "FMA:60187",
+        "UBERON:0001846"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-068",
+      "system_id": "S06",
+      "title": "Nasal Septum, Turbinates, Olfactory Cleft & Paranasal Sinuses (Ostiomeatal)",
+      "fma_uberon_roots": [
+        "FMA:54738",
+        "UBERON:0001825"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-069",
+      "system_id": "S07",
+      "title": "Nasopharynx, Oropharynx, Laryngopharynx & Eustachian Ostia",
+      "fma_uberon_roots": [
+        "FMA:46688",
+        "UBERON:0006562"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-070",
+      "system_id": "S07",
+      "title": "Larynx Cartilages (Thyroid/Cricoid/Arytenoid), Epiglottis & Vocal Folds",
+      "fma_uberon_roots": [
+        "FMA:55097",
+        "UBERON:0001737"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-071",
+      "system_id": "S07",
+      "title": "Trachea Hyaline C-Rings, Trachealis Smooth Muscle & Carina Bifurcation",
+      "fma_uberon_roots": [
+        "FMA:7394",
+        "UBERON:0003126"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-072",
+      "system_id": "S07",
+      "title": "Main & Lobar Bronchial Bifurcations (Generations G1-G2)",
+      "fma_uberon_roots": [
+        "FMA:7395",
+        "UBERON:0002185"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-073",
+      "system_id": "S07",
+      "title": "Segmental & Subsegmental Bronchial Tree (Generations G3-G16)",
+      "fma_uberon_roots": [
+        "FMA:7408",
+        "UBERON:0002186"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-074",
+      "system_id": "S07",
+      "title": "Terminal/Respiratory Bronchioles & Alveolar Acini (Generations G17-G23)",
+      "fma_uberon_roots": [
+        "FMA:7398",
+        "UBERON:0002299"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-075",
+      "system_id": "S07",
+      "title": "Right Lung Three Lobes & Ten Bronchopulmonary Segments",
+      "fma_uberon_roots": [
+        "FMA:7309",
+        "UBERON:0002167"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-076",
+      "system_id": "S07",
+      "title": "Left Lung Two Lobes, Lingula & Eight-to-Ten Bronchopulmonary Segments",
+      "fma_uberon_roots": [
+        "FMA:7310",
+        "UBERON:0002168"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-077",
+      "system_id": "S07",
+      "title": "Visceral/Parietal Pleural Cavity SDF & Pulmonary Hilum Mechanics",
+      "fma_uberon_roots": [
+        "FMA:9583",
+        "UBERON:0000977"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile B",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-078",
+      "system_id": "S08",
+      "title": "Oral Cavity, Tongue, Hard/Soft Palate & Parotid/Submandibular/Sublingual Glands",
+      "fma_uberon_roots": [
+        "FMA:49184",
+        "UBERON:0000167"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-079",
+      "system_id": "S08",
+      "title": "Oesophagus Muscularis & Upper/Lower Oesophageal Sphincters",
+      "fma_uberon_roots": [
+        "FMA:7131",
+        "UBERON:0001043"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-080",
+      "system_id": "S08",
+      "title": "Stomach Cardia, Fundus, Body, Pylorus, Gastric Rugae & Four-Layer Wall",
+      "fma_uberon_roots": [
+        "FMA:7148",
+        "UBERON:0000945"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-081",
+      "system_id": "S08",
+      "title": "Duodenum C-Loop, Major/Minor Papillae & Suspensory Muscle of Treitz",
+      "fma_uberon_roots": [
+        "FMA:7206",
+        "UBERON:0002114"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-082",
+      "system_id": "S08",
+      "title": "Jejunum, Ileum, Plicae Circulares, Villi Scale & Ileocaecal Valve",
+      "fma_uberon_roots": [
+        "FMA:7207",
+        "UBERON:0002115"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-083",
+      "system_id": "S08",
+      "title": "Caecum, Ascending/Transverse/Descending/Sigmoid Colon, Haustra & Taeniae",
+      "fma_uberon_roots": [
+        "FMA:14543",
+        "UBERON:0001155"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-084",
+      "system_id": "S08",
+      "title": "Rectum, Anal Canal, Columns of Morgagni & Internal/External Sphincters",
+      "fma_uberon_roots": [
+        "FMA:14544",
+        "UBERON:0001052"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-085",
+      "system_id": "S08",
+      "title": "Liver Macroscopic Lobes, Falciform/Coronary Ligaments & Hepatic Veins",
+      "fma_uberon_roots": [
+        "FMA:7197",
+        "UBERON:0002107"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-086",
+      "system_id": "S08",
+      "title": "Liver Couinaud Functional Segments I-IV & Left Portal Triad",
+      "fma_uberon_roots": [
+        "FMA:15730",
+        "UBERON:0001114"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-087",
+      "system_id": "S08",
+      "title": "Liver Couinaud Segments V-VIII, Lobular Sinusoids & .m64 Steatosis Lattice",
+      "fma_uberon_roots": [
+        "FMA:15736",
+        "UBERON:0001115"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-088",
+      "system_id": "S08",
+      "title": "Gallbladder, Cystic/Common Hepatic/Bile Ducts & Sphincter of Oddi",
+      "fma_uberon_roots": [
+        "FMA:7202",
+        "UBERON:0002110"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-089",
+      "system_id": "S08",
+      "title": "Pancreas Head/Uncinate/Neck/Body/Tail, Wirsung Duct & Islets of Langerhans",
+      "fma_uberon_roots": [
+        "FMA:7198",
+        "UBERON:0001264"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-090",
+      "system_id": "S08",
+      "title": "Peritoneal Cavity SDF, Mesentery, Greater/Lesser Omenta & Bio2RDF CYP450 Spine",
+      "fma_uberon_roots": [
+        "FMA:9584",
+        "UBERON:0002358"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile B",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-091",
+      "system_id": "S09",
+      "title": "Renal Fibrous Capsule, Cortex & Renal Columns of Bertin",
+      "fma_uberon_roots": [
+        "FMA:15581",
+        "UBERON:0001225"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-092",
+      "system_id": "S09",
+      "title": "Renal Medullary Pyramids, Papillae & Minor/Major Calyces",
+      "fma_uberon_roots": [
+        "FMA:15582",
+        "UBERON:0001228"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-093",
+      "system_id": "S09",
+      "title": "Renal Pelvis, Hilum & Segmental Interlobar/Arcuate Vascular Trees",
+      "fma_uberon_roots": [
+        "FMA:15575",
+        "UBERON:0001224"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-094",
+      "system_id": "S09",
+      "title": "KLOD0 Cortical/Juxtamedullary Nephron Unit, Podocytes & APOL1/OAT1 Anchors",
+      "fma_uberon_roots": [
+        "FMA:17693",
+        "UBERON:0001285"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile B",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-095",
+      "system_id": "S09",
+      "title": "Bilateral Ureters, UPJ/UVJ Peristaltic Junctions & Retroperitoneal Path",
+      "fma_uberon_roots": [
+        "FMA:9704",
+        "UBERON:0000056"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-096",
+      "system_id": "S09",
+      "title": "Urinary Bladder Detrusor Layers, Trigone & Internal Urethral Sphincter",
+      "fma_uberon_roots": [
+        "FMA:15900",
+        "UBERON:0001255"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-097",
+      "system_id": "S09",
+      "title": "Sex-Specific Male/Female Urethra & External Urethral Sphincter",
+      "fma_uberon_roots": [
+        "FMA:19667",
+        "UBERON:0000057"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-098",
+      "system_id": "S10",
+      "title": "HPA Neuroendocrine Axis (Pineal, Pituitary, Adrenal Cortex/Medulla)",
+      "fma_uberon_roots": [
+        "FMA:9602",
+        "UBERON:0000949"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile B",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-099",
+      "system_id": "S10",
+      "title": "Thyroid Lobes/Isthmus, Four Parathyroid Glands & Recurrent Nerve Clearance",
+      "fma_uberon_roots": [
+        "FMA:9603",
+        "UBERON:0002046"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-100",
+      "system_id": "S10",
+      "title": "Ovaries with Follicular, Ovulatory & Luteal Cyclic Morph States",
+      "fma_uberon_roots": [
+        "FMA:7209",
+        "UBERON:0000992"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-101",
+      "system_id": "S10",
+      "title": "Fallopian Tubes, Infundibular Fimbriae & Broad/Suspensory Ligaments",
+      "fma_uberon_roots": [
+        "FMA:18245",
+        "UBERON:0003889"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-102",
+      "system_id": "S10",
+      "title": "Uterus Perimetrium, Spiral Myometrium & Cyclic Endometrial Strata",
+      "fma_uberon_roots": [
+        "FMA:17558",
+        "UBERON:0000995"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-103",
+      "system_id": "S10",
+      "title": "Cervix, Vaginal Rugae, Vulva, Clitoral Complex & Pelvic Support Ligaments",
+      "fma_uberon_roots": [
+        "FMA:17740",
+        "UBERON:0000996"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-104",
+      "system_id": "S10",
+      "title": "Mammary Glands, Lactiferous Ducts & Lactation Lobuloalveolar Morphs",
+      "fma_uberon_roots": [
+        "FMA:9601",
+        "UBERON:0001911"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-105",
+      "system_id": "S10",
+      "title": "Testes, Seminiferous Lobules, Epididymis, Vas Deferens & Spermatic Cord",
+      "fma_uberon_roots": [
+        "FMA:7210",
+        "UBERON:0000473"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-106",
+      "system_id": "S10",
+      "title": "Prostate Zones (PZ/TZ/CZ), Seminal Vesicles & Bulbourethral Glands",
+      "fma_uberon_roots": [
+        "FMA:9600",
+        "UBERON:0002367"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-107",
+      "system_id": "S10",
+      "title": "Penile Corpora Cavernosa/Spongiosum & Dorsal Neurovascular Bundle",
+      "fma_uberon_roots": [
+        "FMA:9707",
+        "UBERON:0000989"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-108",
+      "system_id": "S10",
+      "title": "Pregnancy Trimester 1 Uteroplacental Remodeling & Pairwise Embryonic Dyad",
+      "fma_uberon_roots": [
+        "FMA:63934",
+        "UBERON:0001987"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-109",
+      "system_id": "S10",
+      "title": "Pregnancy Trimesters 2-3 Uteroplacental Interface & Fetal Cavity Displacement",
+      "fma_uberon_roots": [
+        "FMA:63934",
+        "UBERON:0001987"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-110",
+      "system_id": "S10",
+      "title": "Ontogenetic Life-Course SSM Bases (Infant, Child, Adolescent, Adult, Elder)",
+      "fma_uberon_roots": [
+        "UBERON:0000105",
+        "FMA:20394"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile B",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-111",
+      "system_id": "S10",
+      "title": "Global Human Anthropometric SSM PCA Modes (Cormic, Craniofacial, Pelvic)",
+      "fma_uberon_roots": [
+        "UBERON:0001062",
+        "FMA:20394"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile B",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-112",
+      "system_id": "S11",
+      "title": "Pigment-Neutral Epidermal/Dermal Histological Master (d in [0.92, 1.00])",
+      "fma_uberon_roots": [
+        "FMA:7163",
+        "UBERON:0002097"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-113",
+      "system_id": "S11",
+      "title": "Continuous ITA-Deg Chromophore .emf v4 Bed (Eumelanin/Hb/Bilirubin/rPPG)",
+      "fma_uberon_roots": [
+        "CL:0000148",
+        "UBERON:0001003"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile B",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-114",
+      "system_id": "S11",
+      "title": "Pilosebaceous Follicle Curvature Spectrum, Eccrine/Apocrine & Nail Matrix",
+      "fma_uberon_roots": [
+        "FMA:70752",
+        "UBERON:0002073"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-115",
+      "system_id": "S11",
+      "title": "Subcutaneous White Adipose (SAT, d in [0.75, 0.92]) + Retinacula Cutis Septa",
+      "fma_uberon_roots": [
+        "FMA:75503",
+        "UBERON:0002190"
+      ],
+      "klod_tiers": [
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "core",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-116",
+      "system_id": "S11",
+      "title": "Visceral White Adipose (WAT) Mesenteric/Omental/Perirenal Depots",
+      "fma_uberon_roots": [
+        "FMA:20116",
+        "UBERON:0014454"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-117",
+      "system_id": "S11",
+      "title": "Brown Adipose Tissue (BAT) Supraclavicular & Paravertebral Thermogenic Depots",
+      "fma_uberon_roots": [
+        "FMA:62205",
+        "UBERON:0001348"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-118",
+      "system_id": "S11",
+      "title": "Pathology Regimes 1-2: Adipose Hypertrophy & Displace-Only Encapsulated Cysts",
+      "fma_uberon_roots": [
+        "DOID:9970",
+        "UBERON:0001013"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile A",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-119",
+      "system_id": "S11",
+      "title": "Pathology Regime 3: DOID/HP-Guarded Invasive Neoplasm + Genomics .q42 Spine",
+      "fma_uberon_roots": [
+        "DOID:162",
+        "HP:0002664"
+      ],
+      "klod_tiers": [
+        "KLOD0",
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile B",
+      "target_hmc_edition": "diagnostic-master",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    },
+    {
+      "packet_id": "AT-WP-120",
+      "system_id": "S11",
+      "title": "Pathology Regime 4: Zero-Mesh 2D PDE Cutaneous Rash Across All ITA Tones",
+      "fma_uberon_roots": [
+        "HP:0000988",
+        "UBERON:0002097"
+      ],
+      "klod_tiers": [
+        "KLOD1",
+        "KLOD2",
+        "KLOD3"
+      ],
+      "colab_profile": "Profile B",
+      "target_hmc_edition": "standard",
+      "clean_title_sources": [
+        "NIH/NLM Visible Human Project (Public Domain 0.33mm Cryosection + CT + MRI)",
+        "1918 Gray's Anatomy 20th Ed. Plates (Public Domain)",
+        "ISO 7250-1 Global Anthropometry & Peer-Reviewed Biomechanics",
+        "Standard Scientific Concept IRIs (FMA / UBERON / CL / HPO / DOID / SNOMED / LOINC)"
+      ],
+      "license": "CC-BY-NC-ND-4.0",
+      "zero_network_offline_only": true,
+      "status": "registered"
+    }
+  ]
+}
