@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build-wellfair-qap:
@@ -43,4 +43,14 @@ jobs:
             "$QAPC" check-env . exact --profile "$p"
             echo "::endgroup::"
           done
+
+      - name: Publish wellfair.qap to GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v3
+        with:
+          tag_name: ${{ github.ref_name }}
+          name: Webizen WellFair (${{ github.ref_name }})
+          files: dist/wellfair.qap
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
