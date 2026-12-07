@@ -3,14 +3,18 @@
 //! Copyright (c) 2026 Timothy Charles Holborn. All rights reserved.
 //! License: CC BY-NC-ND 4.0.
 
+pub mod anchor_qar_archiver;
 pub mod biophysical_rppg_telehealth;
 pub mod civics_au_human_rights_observatory;
+pub mod custody_lifecycle;
 pub mod evidentiary_cold_archiver_qar;
 pub mod fiduciary_directory;
 pub mod household_vps;
+pub mod live_call_verification;
 pub mod pharmacokinetics_meds_diet_anatomy;
 pub mod qap_container_and_vibe_runtime;
 pub mod qecp_identities;
+pub mod sanctuary_bioseal;
 pub mod sanctuary_duress_n3_shacl_wallet;
 pub mod sanctuary_ingest;
 
