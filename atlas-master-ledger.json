@@ -54,7 +54,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-001.hmc",
+      "hmc_bytes": 6715157,
+      "hmc_sha256": "7b1fa91467858d15537641ec813a667cf30475a9edb3bb147fbc916b1d84c71a",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-002",
@@ -80,7 +86,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-002.hmc",
+      "hmc_bytes": 9580834,
+      "hmc_sha256": "cca2e11f010d44798fa89e641c61c73b7ea6bd1f18f96143d0b2230eaf996b50",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-003",
@@ -105,7 +117,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-003.hmc",
+      "hmc_bytes": 7902578,
+      "hmc_sha256": "72716938e3cb2f8835f5cd3a62557c73e44f7f27c1fc0a0d11c80612c8699ca3",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-004",
@@ -131,7 +149,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-004.hmc",
+      "hmc_bytes": 9736852,
+      "hmc_sha256": "59dd34c039c0c8f120677aafed0d4dd15af44072880ed9d0ca37ff3f6f9838c2",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-005",
@@ -156,7 +180,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-005.hmc",
+      "hmc_bytes": 7463946,
+      "hmc_sha256": "5aca0ffa7c871893f63f14fbb5cd8fdbd195fcf14db789c76f46f8e7aec6a501",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-006",
@@ -182,7 +212,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-006.hmc",
+      "hmc_bytes": 8995008,
+      "hmc_sha256": "f5310acc7d8ac6e3d82220a87215a17d69d176929c70250aadb0cf009e417bcd",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-007",
@@ -206,7 +242,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-007.hmc",
+      "hmc_bytes": 6752034,
+      "hmc_sha256": "c7e3240966dcb9fad851366e2ab0147db04b26a609d101dd1d084f9a0ec75371",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-008",
@@ -230,7 +272,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-008.hmc",
+      "hmc_bytes": 6752042,
+      "hmc_sha256": "88b3562aeb35af050fa5d6ae48bd92455244516c978061823a059410c14ba3c3",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-009",
@@ -254,7 +302,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-009.hmc",
+      "hmc_bytes": 7202952,
+      "hmc_sha256": "6f38c57756a35b22f819dcaff3cdff695e0bc8c4ef37d0c42aa3d44a6fce6d9a",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-010",
@@ -279,7 +333,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-010.hmc",
+      "hmc_bytes": 7463921,
+      "hmc_sha256": "f443972c4df1fc855f8e380cc98d8e3ed254fd7a15b774beaca6c3a1d5676cd4",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-011",
@@ -304,7 +364,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-011.hmc",
+      "hmc_bytes": 7132162,
+      "hmc_sha256": "44c2ad70f1b4e5ac434daaee27f25901c6c34fd1567e6ea8ed13616b10884d1e",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-012",
@@ -330,7 +396,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-012.hmc",
+      "hmc_bytes": 9736770,
+      "hmc_sha256": "75d12348142873a6adfdd18085a7f445f8340cdbb7cbaae9eb4ddccbbbe1fcb6",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-013",
@@ -354,7 +426,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-013.hmc",
+      "hmc_bytes": 6711063,
+      "hmc_sha256": "8a08c87603d1daa9186d8b3fd963f07a52ab2469a53b4b017b6bdb981582432e",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-014",
@@ -380,7 +458,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-014.hmc",
+      "hmc_bytes": 7115008,
+      "hmc_sha256": "56d050a2a99f4f1c9ce8282a8e60149ee22986ee567bc5fa7b6c6d100d5a85cf",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-015",
@@ -405,7 +489,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-015.hmc",
+      "hmc_bytes": 7414809,
+      "hmc_sha256": "05bb94dc29b2f5798452bb461e6fbcf789a65ef8452b91caa01e0a2e4df17266",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-016",
@@ -430,7 +520,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-016.hmc",
+      "hmc_bytes": 7414784,
+      "hmc_sha256": "668d5420ae9c6537ad515fba0a3ac99351abeae28c32886ae0268aace78d132a",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-017",
@@ -456,7 +552,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-017.hmc",
+      "hmc_bytes": 7885057,
+      "hmc_sha256": "e2331e5da77d83545fd6980031201689ccee21209e066c618bcc6ec6dc40abad",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-018",
@@ -482,7 +584,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-018.hmc",
+      "hmc_bytes": 8982779,
+      "hmc_sha256": "09a9dc23da4727ff179456a45aa3e02fcfbe13571d3f753ce86b25b2660f2398",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-019",
@@ -507,7 +615,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-019.hmc",
+      "hmc_bytes": 7427095,
+      "hmc_sha256": "75d3fe11100cf068e49684e1de60eeca7c9956f8fb8cd9c8ec429f603f132d78",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-020",
@@ -531,7 +645,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-020.hmc",
+      "hmc_bytes": 6768424,
+      "hmc_sha256": "6e41401c73d8986f0b14713a75edafb240b52afaaa437d56a186335abd7ce82b",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-021",
@@ -555,7 +675,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-021.hmc",
+      "hmc_bytes": 6735648,
+      "hmc_sha256": "c8b6499ebd716bf00bf9b7cb01119ff20e0f9b50c2e143b27fd01ae2fa32599b",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-022",
@@ -580,7 +706,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-022.hmc",
+      "hmc_bytes": 7504933,
+      "hmc_sha256": "56c1bc850497151899a4abb34a0975505c4e4300d1c4b1ae90b62a40dff5555f",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-023",
@@ -605,7 +737,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-023.hmc",
+      "hmc_bytes": 7128079,
+      "hmc_sha256": "e505ad51df448bad57a070a405cca4f5a4e7cd9eac713587dd36b5588cfd6715",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-024",
@@ -630,7 +768,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-024.hmc",
+      "hmc_bytes": 7062555,
+      "hmc_sha256": "67d7bc396448e88dc1cd79ed2ed6eef945f2b88c774d8379e4a3cf858121e26f",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-025",
@@ -656,7 +800,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-025.hmc",
+      "hmc_bytes": 7549176,
+      "hmc_sha256": "308a3299315ebb455ea22fc47e83137b4f97ebadd9966fee4fb4dc3a8e045600",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-026",
@@ -681,7 +831,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-026.hmc",
+      "hmc_bytes": 7062544,
+      "hmc_sha256": "e09101a955d3e304012d586dff1e09af5125dabb3ec07bc5030840da0db8646b",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-027",
@@ -705,7 +861,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-027.hmc",
+      "hmc_bytes": 6711074,
+      "hmc_sha256": "5589ad78d378e1680742cbbcd41baf5e15d57523c439662003b983ef82bdab64",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-028",
@@ -729,7 +891,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-028.hmc",
+      "hmc_bytes": 7149727,
+      "hmc_sha256": "50ae6902ec8b012863f82ddd2c7b531133a05e7202b35903f92644b21d923209",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-029",
@@ -755,7 +923,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-029.hmc",
+      "hmc_bytes": 8909433,
+      "hmc_sha256": "5ee4959fedf47c03db6ef4f49b32efbcdd3eca837e7db59e9a66a4a138c46506",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-030",
@@ -781,7 +955,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-030.hmc",
+      "hmc_bytes": 8466676,
+      "hmc_sha256": "01d843009907b8a8bbf4c6a3a2a21cf4d822b7b7c468daa15921a54f61a430ae",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-031",
@@ -806,7 +986,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-031.hmc",
+      "hmc_bytes": 7701882,
+      "hmc_sha256": "f6b594093064ae6582225e677f36e3097de6e54f9c85daa89fb538a46250ae3f",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-032",
@@ -830,7 +1016,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-032.hmc",
+      "hmc_bytes": 7149737,
+      "hmc_sha256": "9266b940486462ce33665aa15c91e588e69feadc2d215a221f46581941be14e4",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-033",
@@ -856,7 +1048,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-033.hmc",
+      "hmc_bytes": 9400589,
+      "hmc_sha256": "b4bba7dc1807b3b63a7caa1d13e26531a7b0878455fad0a980991ead3341817a",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-034",
@@ -881,7 +1079,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-034.hmc",
+      "hmc_bytes": 7189513,
+      "hmc_sha256": "8a2d4f2babccb35c0c1e59962ed2a8c60e2e0b72dbe7ac270ae0cef29cdb7f0b",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-035",
@@ -906,7 +1110,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-035.hmc",
+      "hmc_bytes": 7357461,
+      "hmc_sha256": "ab48041c3df955f9602c1a850c7e4a9d62efa94491266c4d2b557aa08c008ffb",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-036",
@@ -931,7 +1141,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-036.hmc",
+      "hmc_bytes": 7718271,
+      "hmc_sha256": "a1781e1b2325f4c0f7b766c1c7859a2e60bcb3c87c7f2a071860720b04e963c7",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-037",
@@ -956,7 +1172,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-037.hmc",
+      "hmc_bytes": 7259124,
+      "hmc_sha256": "dc30cc740cdb1fad83fe24f72808477dcd35951ac5e40ae7c93bf7455060dff1",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-038",
@@ -981,7 +1203,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-038.hmc",
+      "hmc_bytes": 7504912,
+      "hmc_sha256": "fbb45d9098941ecbaad4bc3bbb78c4eb4ba71592b309bd038f159b40cf6d945d",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-039",
@@ -1006,7 +1234,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-039.hmc",
+      "hmc_bytes": 7410714,
+      "hmc_sha256": "fbed70c061d461b52c222e9c8653f1fb582ae114cfcc1af14b0c3f9b3bcf3f21",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-040",
@@ -1031,7 +1265,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-040.hmc",
+      "hmc_bytes": 7504922,
+      "hmc_sha256": "1a1df2044d561d3eb94d5c4838d1e52a3d2b864011156ad929d7a5e50c7582da",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-041",
@@ -1055,7 +1295,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-041.hmc",
+      "hmc_bytes": 6743838,
+      "hmc_sha256": "e3ecf4add8528a240064ef773e2fcbd8e455dec45712ef4946424dbd3c85b28d",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-042",
@@ -1079,7 +1325,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-042.hmc",
+      "hmc_bytes": 6719270,
+      "hmc_sha256": "07aaee96ac056d425672ab1cb20b8dcd0c0535a6deb3b251db7301a3281cbe8e",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-043",
@@ -1104,7 +1356,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-043.hmc",
+      "hmc_bytes": 7873905,
+      "hmc_sha256": "4c5535bf783f6c87b1b1635679900d98ed69476c0f9c02c5535fe5b33add35b1",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-044",
@@ -1130,7 +1388,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-044.hmc",
+      "hmc_bytes": 9048300,
+      "hmc_sha256": "a6763da4fc3466c2230494d7260c1ef5e533e75351626432011089c77b9a9712",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-045",
@@ -1156,7 +1420,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-045.hmc",
+      "hmc_bytes": 9629976,
+      "hmc_sha256": "a9c9ebf1cbc65597b32cecf237338d681c41d63b8b756c4d7f151da693b2d8eb",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-046",
@@ -1180,7 +1450,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-046.hmc",
+      "hmc_bytes": 6657837,
+      "hmc_sha256": "c468a96e28d69d84c61901a6022dff87db3fbe8af9ec5e1f98314e571451aa0b",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-047",
@@ -1205,7 +1481,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-047.hmc",
+      "hmc_bytes": 7050254,
+      "hmc_sha256": "486e9263a68acb93db45f8ba3d76c7748e48e37e10c054ab5c74335fbee0776c",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-048",
@@ -1230,7 +1512,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-048.hmc",
+      "hmc_bytes": 7296007,
+      "hmc_sha256": "cd1a6d1d6f45d9d48b398c7aeaf7cf7a758488996e699ad5585529563d0b9865",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-049",
@@ -1256,7 +1544,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-049.hmc",
+      "hmc_bytes": 8638737,
+      "hmc_sha256": "d240409bc1364c8a1d1ae73b7cd71c050682b4eab842fd75e63c7f3f7f45c072",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-050",
@@ -1281,7 +1575,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-050.hmc",
+      "hmc_bytes": 7296053,
+      "hmc_sha256": "06e6056789b3f3952316d83f178fa82c5ab465d841ba7bf9921a7d8fb810e620",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-051",
@@ -1306,7 +1606,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-051.hmc",
+      "hmc_bytes": 7050237,
+      "hmc_sha256": "c4ff816572233b014d08475d90d4ab3246f75e8689ad3d8cfc4d840217cd4a74",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-052",
@@ -1330,7 +1636,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-052.hmc",
+      "hmc_bytes": 6715148,
+      "hmc_sha256": "f594c478d17006f46a28ce479da169078834f8d5872594826bbaf47381a3292d",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-053",
@@ -1354,7 +1666,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-053.hmc",
+      "hmc_bytes": 6743842,
+      "hmc_sha256": "cf7933940804fe195082044e6f46d988210d37391b7d77a90f6aa73788a6a26d",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-054",
@@ -1380,7 +1698,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-054.hmc",
+      "hmc_bytes": 8638751,
+      "hmc_sha256": "eb027c09c451b43405c4da070f12f5af3c964b91f3ab0f4059c5131d57535e29",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-055",
@@ -1406,7 +1730,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-055.hmc",
+      "hmc_bytes": 8982765,
+      "hmc_sha256": "180e202dc5983d329a6cc0c2c0530717910ae3ea60104bc72b7f8acead295b53",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-056",
@@ -1431,7 +1761,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-056.hmc",
+      "hmc_bytes": 7410697,
+      "hmc_sha256": "44e2f00d7ec105db01add53a2241cd88760738b8518552f015baab6ff0852cee",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-057",
@@ -1456,7 +1792,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-057.hmc",
+      "hmc_bytes": 7414803,
+      "hmc_sha256": "020bbd229dc78fe958c4e917196ea7869cc93de449bde718c039cd521a026c22",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-058",
@@ -1481,7 +1823,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-058.hmc",
+      "hmc_bytes": 7492601,
+      "hmc_sha256": "21bc1622952e2c94cd7f495690bb3e271cbe329c63de44b1226b36510ee127b9",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-059",
@@ -1507,7 +1855,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-059.hmc",
+      "hmc_bytes": 9044220,
+      "hmc_sha256": "928b52428c7fba0b81d3eace6c9e93ac9c040e874bec488757d6e50225bebaa1",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-060",
@@ -1532,7 +1886,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-060.hmc",
+      "hmc_bytes": 7062548,
+      "hmc_sha256": "09567fd6ca5fff9c649004243b69d5d59f6281c80079d6abfa9e636e38ec26bc",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-061",
@@ -1558,7 +1918,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-061.hmc",
+      "hmc_bytes": 7885082,
+      "hmc_sha256": "58609804b97e7946445552c57b7aa354c68b3ff20630d4a64702bcc6eda1c108",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-062",
@@ -1584,7 +1950,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-062.hmc",
+      "hmc_bytes": 7885052,
+      "hmc_sha256": "f84893cdd5165ca36ad0c4f8516d6d45df44d7d10823d8b2c0eedab9b166ae24",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-063",
@@ -1609,7 +1981,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-063.hmc",
+      "hmc_bytes": 7062530,
+      "hmc_sha256": "4409d45ffd90833178b70c67c132f7772735da60c1bb0f52627d2cae5d4c04fc",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-064",
@@ -1634,7 +2012,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-064.hmc",
+      "hmc_bytes": 7751031,
+      "hmc_sha256": "71e87d5f1c41c8f044923aca033a131bc25d67cc4217ae3db5d13358011577e1",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-065",
@@ -1660,7 +2044,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-065.hmc",
+      "hmc_bytes": 8995401,
+      "hmc_sha256": "2065df239b71e961e3b32fce5da2dd128689543391af4e14632fb66efef93a61",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-066",
@@ -1686,7 +2076,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-066.hmc",
+      "hmc_bytes": 8995448,
+      "hmc_sha256": "f7e5ad62d03e7d2285f05a16b35bfe989f76fb2e51b4e6463b21635e07e8d9e0",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-067",
@@ -1712,7 +2108,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-067.hmc",
+      "hmc_bytes": 8556807,
+      "hmc_sha256": "52f4b629ce783aeb161a680e78237425e46d7ea07a982ebc3a2c87f8c6d36e44",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-068",
@@ -1737,7 +2139,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-068.hmc",
+      "hmc_bytes": 7062546,
+      "hmc_sha256": "480d5279c6ae5a20d4c560e669811634201a60bf6c8964dff4c99f6be4a22bcd",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-069",
@@ -1762,7 +2170,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-069.hmc",
+      "hmc_bytes": 7414771,
+      "hmc_sha256": "9c8a4eeb5d8cdb57367edd04827ab2605109b353572ccd5dca709ea9096c68c3",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-070",
@@ -1787,7 +2201,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-070.hmc",
+      "hmc_bytes": 7857538,
+      "hmc_sha256": "0353b625e88b2f54ff9cd16ef9b533371a0815da2b41332284b3044871928480",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-071",
@@ -1811,7 +2231,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-071.hmc",
+      "hmc_bytes": 7182481,
+      "hmc_sha256": "594f629e73d6352829e74b145b38897aa0279dc85b7d3548bd29229226e1dcc7",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-072",
@@ -1835,7 +2261,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-072.hmc",
+      "hmc_bytes": 7207053,
+      "hmc_sha256": "6d66561df9cfdac8b026eb70136f9ac4bd27bd4c8315119e34182437674e1d6b",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-073",
@@ -1860,7 +2292,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-073.hmc",
+      "hmc_bytes": 7947654,
+      "hmc_sha256": "405f779bac5647c54057f4341a235e5006f359e8eac7bf7ad3e5674dd7bc0538",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-074",
@@ -1886,7 +2324,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-074.hmc",
+      "hmc_bytes": 9618053,
+      "hmc_sha256": "a3564e186deaedafc26fd3b7de9c469e31783204850f9de656178f55f64bf5fe",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-075",
@@ -1910,7 +2354,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-075.hmc",
+      "hmc_bytes": 7174305,
+      "hmc_sha256": "21b76bebaae7969f0d5b761145f5417f5305b9e5ec2f8a712abbbfcc65c4197a",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-076",
@@ -1934,7 +2384,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-076.hmc",
+      "hmc_bytes": 7141529,
+      "hmc_sha256": "ce41eeed86fa8b59f70e26c4c84d7827247e5eb5b60f2d545a7c6a005cbe18cc",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-077",
@@ -1959,7 +2415,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-077.hmc",
+      "hmc_bytes": 7504916,
+      "hmc_sha256": "b47a84f0e81235beb93353d88104f4f3ffee53a7e3110ec3b0937e76386a43d2",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-078",
@@ -1984,7 +2446,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-078.hmc",
+      "hmc_bytes": 7414773,
+      "hmc_sha256": "d1bd794204dbd91af0e4cb5f40a187eedb6b1b844687abf7d8e2b34c186f500e",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-079",
@@ -2008,7 +2476,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-079.hmc",
+      "hmc_bytes": 6768402,
+      "hmc_sha256": "728a4c66effb0457c39e8c44fe4e8097def963907f4ec420c31def804d145291",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-080",
@@ -2032,7 +2506,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-080.hmc",
+      "hmc_bytes": 6719263,
+      "hmc_sha256": "5f6b97a601fce0c2cf9cef986692e560bcf22b5d243dff1bd29728607f64e038",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-081",
@@ -2057,7 +2537,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-081.hmc",
+      "hmc_bytes": 7324699,
+      "hmc_sha256": "4349ac830ef028355f05db64e91425ed040b59026b283c6ee2b5355377d50b6c",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-082",
@@ -2081,7 +2567,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-082.hmc",
+      "hmc_bytes": 7174285,
+      "hmc_sha256": "228c633ff17c1b679c130ce2504ceb2f8cdf5c794cfeaaee3d427ea53515c629",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-083",
@@ -2105,7 +2597,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-083.hmc",
+      "hmc_bytes": 6735643,
+      "hmc_sha256": "1a72cfff3da9f2716e1f1f1f99792bb0a878c995b9a7b756b5f5482e34589374",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-084",
@@ -2130,7 +2628,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-084.hmc",
+      "hmc_bytes": 7312398,
+      "hmc_sha256": "a8420f6acfafefd2bf5b8206dbc17ed36afd398bb2f3196f51403033d202e65d",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-085",
@@ -2154,7 +2658,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-085.hmc",
+      "hmc_bytes": 6711094,
+      "hmc_sha256": "07d2bff2caee79e67bf92352af9775947a54f53dd12d5154f74f43ad9e3dd89e",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-086",
@@ -2180,7 +2690,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-086.hmc",
+      "hmc_bytes": 8577266,
+      "hmc_sha256": "2e76cefa4aa3c565680029aaa76be24d3a0fb7fa5c34559aa731d01d4c91c862",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-087",
@@ -2206,7 +2722,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-087.hmc",
+      "hmc_bytes": 8577248,
+      "hmc_sha256": "9b76c63b97f46477dfd17c437a53b7a4653213f48d5f45577b2ed4733ef02a30",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-088",
@@ -2231,7 +2753,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-088.hmc",
+      "hmc_bytes": 7283727,
+      "hmc_sha256": "0249a95c78bfd07daee386ca3b526e85550622e859e2652c701114cf9f9f0234",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-089",
@@ -2255,7 +2783,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-089.hmc",
+      "hmc_bytes": 6719276,
+      "hmc_sha256": "9c402bea6535c1c33b255d09c9f766eef623782f63d0f2ab6c71fb586018897d",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-090",
@@ -2280,7 +2814,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-090.hmc",
+      "hmc_bytes": 7427089,
+      "hmc_sha256": "ccccace6bcc78c545f2fbb5de4f4fcdfcdc40001b1d6989ff21e1c402914255a",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-091",
@@ -2304,7 +2844,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-091.hmc",
+      "hmc_bytes": 6706986,
+      "hmc_sha256": "14c279edf9933291ee411bf01d951a8df436876e85005a72210583cf3ab2cf10",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-092",
@@ -2329,7 +2875,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-092.hmc",
+      "hmc_bytes": 7300102,
+      "hmc_sha256": "c062bff1ff42f26da59548edea34b39fe4a6d562c9045468df6770868db3c706",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-093",
@@ -2354,7 +2906,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-093.hmc",
+      "hmc_bytes": 7300129,
+      "hmc_sha256": "5a688ffad95109e29c31a539aedbe55c908877a3329bdb5b5d163e3b9c4fb6a4",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-094",
@@ -2380,7 +2938,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-094.hmc",
+      "hmc_bytes": 8581356,
+      "hmc_sha256": "792e2f286cae87ecc72f5698f647419312e244dc4fd663f4ba818196731c5190",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-095",
@@ -2404,7 +2968,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-095.hmc",
+      "hmc_bytes": 6706997,
+      "hmc_sha256": "6af49d31a1b85adc745b3fb0fe889c4771b07bc60f719294d2c82df5d1cd1705",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-096",
@@ -2428,7 +2998,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-096.hmc",
+      "hmc_bytes": 6715137,
+      "hmc_sha256": "fb9c39dee65c1d1520d95f745b11b6f9fd62713bc83f5973113dba6d36ed425a",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-097",
@@ -2453,7 +3029,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-097.hmc",
+      "hmc_bytes": 7312378,
+      "hmc_sha256": "85c60d8b15fb2c79eadf51223bf142d0394883cf04b8ee91731ee09ab23c7ee8",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-098",
@@ -2477,7 +3059,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-098.hmc",
+      "hmc_bytes": 6715158,
+      "hmc_sha256": "785661e9adf020f58592a8cc48a9b4ed967ab51a353fa43abd530090decb336a",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-099",
@@ -2501,7 +3089,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-099.hmc",
+      "hmc_bytes": 7166106,
+      "hmc_sha256": "1d84cb81ae8b2fdf992b6e5ef68985f73e53e8b9981247f54c3b400857abce5b",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-100",
@@ -2525,7 +3119,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-100.hmc",
+      "hmc_bytes": 6706984,
+      "hmc_sha256": "807a53b32e9c87ccee8a0243e53fab23761c5561cc8b74907ef8c462921e8461",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-101",
@@ -2550,7 +3150,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-101.hmc",
+      "hmc_bytes": 7246855,
+      "hmc_sha256": "46f789322245e74427fb367401e253432f76a16ac9dc716c8f67f8d6ba678e37",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-102",
@@ -2574,7 +3180,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-102.hmc",
+      "hmc_bytes": 6706982,
+      "hmc_sha256": "b667cb69ee182e535ac5b5f84897909bda091f6216e00aa5d9ea805f0c387337",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-103",
@@ -2599,7 +3211,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-103.hmc",
+      "hmc_bytes": 7246875,
+      "hmc_sha256": "26b253f9a44d7493acad5a62eab35f61149ac69436cd9a9a24095c95d055b44e",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-104",
@@ -2624,7 +3242,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-104.hmc",
+      "hmc_bytes": 7373850,
+      "hmc_sha256": "0d896768515c5856f00fee23d89abf79414ac33c41dad65a79be155983465eb8",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-105",
@@ -2648,7 +3272,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-105.hmc",
+      "hmc_bytes": 6715150,
+      "hmc_sha256": "622b0f54f828f5d96c2a3cc94b9a59e9451946d9725ecb6e53ebb7aa3ff3aa12",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-106",
@@ -2672,7 +3302,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-106.hmc",
+      "hmc_bytes": 6715171,
+      "hmc_sha256": "423f1e5e01dfd93a5ba761120b719549fdd34db65a5cef3f80b1ed94fa4572fb",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-107",
@@ -2697,7 +3333,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-107.hmc",
+      "hmc_bytes": 7312387,
+      "hmc_sha256": "d99c9d4823754e3cc8310fc010b1ed9758c05fcea4100eb51a198945fce39757",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-108",
@@ -2723,7 +3365,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-108.hmc",
+      "hmc_bytes": 8536304,
+      "hmc_sha256": "f752e80efd7676b52af15b8e04f33479aa8f552dcb4b618f099adf27b8a67473",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-109",
@@ -2749,7 +3397,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-109.hmc",
+      "hmc_bytes": 8536295,
+      "hmc_sha256": "ace05c82457829dbd6193314f7c273c164f550edc878cd8d26e6af3e5ae8c417",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-110",
@@ -2773,7 +3427,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-110.hmc",
+      "hmc_bytes": 6756117,
+      "hmc_sha256": "ce517561901d3f85f2b657022f8c19a94d37c7db024296f9b8cf7cd91cf190b2",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-111",
@@ -2797,7 +3457,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-111.hmc",
+      "hmc_bytes": 6735635,
+      "hmc_sha256": "56e9edfc587da04f0eb06a78cca5b8af89f4a2944c7b3ac0f8444396355f21bb",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-112",
@@ -2821,7 +3487,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-112.hmc",
+      "hmc_bytes": 6756123,
+      "hmc_sha256": "cc32aa5e58cc07db1cdbc663c15af5c8e3173a8d00cb14acfb6a7b3cc851d9c9",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-113",
@@ -2845,7 +3517,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-113.hmc",
+      "hmc_bytes": 6756145,
+      "hmc_sha256": "8ce2a3d500238fe43bd4b011ddb1ba954fcc88e901ef21c5f572d11dfe2c0493",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-114",
@@ -2870,7 +3548,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-114.hmc",
+      "hmc_bytes": 7492628,
+      "hmc_sha256": "5028b7b7ffaf07699b467abecdad4b180f5cb778f931b28149ffaa978a302aba",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-115",
@@ -2894,7 +3578,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-115.hmc",
+      "hmc_bytes": 6666033,
+      "hmc_sha256": "a1eb4eb37f2b3eae4bdb423e60de83b8a9ec63eae372fa40fde372ea38c0778a",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-116",
@@ -2919,7 +3609,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-116.hmc",
+      "hmc_bytes": 7296009,
+      "hmc_sha256": "6c481483eba0e59bc9ca18f756cd2e0778780845a1b3653f031e72b5e8ee6966",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-117",
@@ -2945,7 +3641,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-117.hmc",
+      "hmc_bytes": 8937757,
+      "hmc_sha256": "74b8e4fd0b291941790bdaea286a8618d1cc9a438b8fd69b37764fc401b866b6",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-118",
@@ -2970,7 +3672,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-118.hmc",
+      "hmc_bytes": 7492617,
+      "hmc_sha256": "a40a388444577ee111bfae03d3ba9d7c3de1dd194de47e9841e02d726bd32c3d",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-119",
@@ -2996,7 +3704,13 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-119.hmc",
+      "hmc_bytes": 9183482,
+      "hmc_sha256": "f5f0b74e302aabf85238f2f95e9726bcc1730e50680b14ea73a84dbfff7d041c",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     },
     {
       "packet_id": "AT-WP-120",
@@ -3021,7 +3735,39 @@
       ],
       "license": "CC-BY-NC-ND-4.0",
       "zero_network_offline_only": true,
-      "status": "registered"
+      "status": "colab_gate_verified_pending_human_review",
+      "hmc_filename": "at-wp-120.hmc",
+      "hmc_bytes": 7492617,
+      "hmc_sha256": "aa13bee29b74eba4fcc8ffd12cafe658494a05b85d2e39a296a3196aa6800a0e",
+      "sentinel_42mib_verified": true,
+      "crc32c_verified": true,
+      "human_visual_acceptance": "pending_human_poet_review"
     }
-  ]
+  ],
+  "release_bundles": {
+    "core": {
+      "filename": "wellfair-atlas-core.hmc",
+      "admitted_packets": 39,
+      "bytes": 134386,
+      "sha256": "daf6b68790c118c16b8ef9c354258c15e9f91cdfe83bf539ac56157abe9c1c8f",
+      "q42_sentinel_bytes": 13501,
+      "verify_outputs": "pass"
+    },
+    "standard": {
+      "filename": "wellfair-atlas-standard-index.hmc",
+      "admitted_packets": 90,
+      "bytes": 171260,
+      "sha256": "fc8431d84379b3ce69b51b9bd7791f6a835242b769ef62dd72e134f0fbd83779",
+      "q42_sentinel_bytes": 27579,
+      "verify_outputs": "pass"
+    },
+    "diagnostic-master": {
+      "filename": "wellfair-atlas-diagnostic-master-index.hmc",
+      "admitted_packets": 120,
+      "bytes": 195838,
+      "sha256": "7728312ea8d24dadd49d3d25e13598cca7337434dafe9eebb39fab18f2641e55",
+      "q42_sentinel_bytes": 35935,
+      "verify_outputs": "pass"
+    }
+  }
 }

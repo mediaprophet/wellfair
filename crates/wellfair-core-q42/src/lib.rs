@@ -3,6 +3,7 @@
 //! Copyright (c) 2026 Timothy Charles Holborn. All rights reserved.
 //! License: CC BY-NC-ND 4.0.
 
+pub mod anatomy_atlas_offline_index;
 pub mod anchor_qar_archiver;
 pub mod biophysical_rppg_telehealth;
 pub mod civics_au_human_rights_observatory;
@@ -11,6 +12,7 @@ pub mod evidentiary_cold_archiver_qar;
 pub mod fiduciary_directory;
 pub mod household_vps;
 pub mod live_call_verification;
+pub mod pathology_dyad_cues;
 pub mod pharmacokinetics_meds_diet_anatomy;
 pub mod qap_container_and_vibe_runtime;
 pub mod qecp_identities;
@@ -20,6 +22,9 @@ pub mod sanctuary_ingest;
 
 pub use fiduciary_directory as evidence_interchange_directory_fiduciary;
 pub use household_vps as household_family_village_vps;
+pub use sanctuary_duress_n3_shacl_wallet::{
+    audit_anti_race_norming, PRED_RACE_CORRECTION_MULTIPLIER,
+};
 pub use sanctuary_ingest as domain_mail_and_sanctuary_importers;
 
 #[cfg(test)]

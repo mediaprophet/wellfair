@@ -7,7 +7,7 @@
 
 use crate::biophysical_rppg_telehealth::CameraRppgAndRespirationReading;
 use crate::pharmacokinetics_meds_diet_anatomy::PharmacokineticOdeCurve;
-use crate::qecp_identities::sha256_hex;
+use crate::qecp_identities::{compute_entry_digest32, hex_decode, hex_encode, sha256_hex};
 use poet_aether_ui::investigation_link_analysis::InstrumentAuthorRole;
 use poet_aether_ui::wordnet_q42_ontology::{
     compile_ontology_to_q42_pack, CompiledQ42OntologyArtifact,
@@ -17,6 +17,141 @@ use serde::{Deserialize, Serialize};
 // ---------------------------------------------------------------------------
 // 1. Dual-PIN Sanctuary & Plausible-Deniability Duress Vault
 // ---------------------------------------------------------------------------
+
+/// Fixed 4-slot constant-shape vault layout: Real (0), Decoy (1), Reserved1 (2), Reserved2 (3).
+pub const CONSTANT_SLOT_COUNT: usize = 4;
+/// Fixed padded payload byte length for every slot (Real, Decoy, Reserved1, Reserved2).
+pub const CONSTANT_SLOT_BYTES: usize = 4096;
+/// Iterated salted KDF round count applied identically across all 4 slots.
+pub const PIN_KDF_ITERATIONS: u32 = 16_384;
+
+/// Prohibited clinical race-correction multiplier predicate IRI (rejected fail-closed).
+pub const PRED_RACE_CORRECTION_MULTIPLIER: &str =
+    "https://wellfare.social/ns/clinical#raceCorrectionMultiplier";
+
+/// Constant-time byte-slice equality check (prevents timing side-channels on verifier digests).
+pub fn ct_eq_bytes(a: &[u8], b: &[u8]) -> bool {
+    if a.len() != b.len() {
+        return false;
+    }
+    let mut diff = 0u8;
+    for (&x, &y) in a.iter().zip(b.iter()) {
+        diff |= x ^ y;
+    }
+    diff == 0
+}
+
+fn derive_salted_pin_key(
+    principal_did: &str,
+    slot_salt: &[u8; 32],
+    pin: &str,
+    iterations: u32,
+) -> [u8; 32] {
+    let mut acc = compute_entry_digest32(
+        format!(
+            "WELLFAIR-SANCTUARY-KDF-V2|{principal_did}|{}|{pin}",
+            hex_encode(slot_salt)
+        )
+        .as_bytes(),
+    );
+    let mut round_buf = [0u8; 68];
+    for round in 0..iterations {
+        round_buf[..32].copy_from_slice(&acc);
+        round_buf[32..64].copy_from_slice(slot_salt);
+        round_buf[64..68].copy_from_slice(&round.to_le_bytes());
+        acc = compute_entry_digest32(&round_buf);
+    }
+    acc
+}
+
+fn slot_verifier_digest(derived_key: &[u8; 32], slot_salt: &[u8; 32]) -> [u8; 32] {
+    let mut buf = Vec::with_capacity(25 + 32 + 32);
+    buf.extend_from_slice(b"WELLFAIR-SLOT-VERIFIER-V2");
+    buf.extend_from_slice(derived_key);
+    buf.extend_from_slice(slot_salt);
+    compute_entry_digest32(&buf)
+}
+
+fn seal_constant_shape_slot(
+    slot_salt: &[u8; 32],
+    derived_key: &[u8; 32],
+    plaintext: &[u8],
+) -> ConstantShapeVaultSlot {
+    let verifier = slot_verifier_digest(derived_key, slot_salt);
+    let max_body = CONSTANT_SLOT_BYTES - 4;
+    let body_len = plaintext.len().min(max_body);
+
+    let mut buf = vec![0u8; CONSTANT_SLOT_BYTES];
+    buf[0..4].copy_from_slice(&(body_len as u32).to_le_bytes());
+    buf[4..4 + body_len].copy_from_slice(&plaintext[..body_len]);
+
+    // Fill padding tail with deterministic domain-separated bytes, then XOR-mask entire 4096 B slot.
+    let mut mask_input = [0u8; 68];
+    mask_input[..32].copy_from_slice(derived_key);
+    mask_input[32..64].copy_from_slice(slot_salt);
+
+    let mut offset = 0usize;
+    let mut block_idx = 0u32;
+    while offset < CONSTANT_SLOT_BYTES {
+        mask_input[64..68].copy_from_slice(&block_idx.to_le_bytes());
+        let stream = compute_entry_digest32(&mask_input);
+        let take = (CONSTANT_SLOT_BYTES - offset).min(32);
+        for i in 0..take {
+            let pos = offset + i;
+            if pos >= 4 + body_len {
+                // Non-zero deterministic padding before masking so reserved and active tails look identical.
+                buf[pos] = stream[i].wrapping_add((pos & 0xFF) as u8);
+            }
+            buf[pos] ^= stream[i];
+        }
+        offset += take;
+        block_idx = block_idx.wrapping_add(1);
+    }
+
+    ConstantShapeVaultSlot {
+        salt_hex: hex_encode(slot_salt),
+        kdf_iterations: PIN_KDF_ITERATIONS,
+        verifier_digest_hex: hex_encode(&verifier),
+        padded_payload_bytes: buf,
+    }
+}
+
+/// One fixed-size (`CONSTANT_SLOT_BYTES = 4096`) opaque slot in the 4-slot Sanctuary vault.
+/// Real, Decoy, Reserved1, and Reserved2 share identical structure, KDF cost, and byte size.
+#[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub struct ConstantShapeVaultSlot {
+    pub salt_hex: String,
+    pub kdf_iterations: u32,
+    pub verifier_digest_hex: String,
+    pub padded_payload_bytes: Vec<u8>,
+}
+
+/// Fail-closed anti-race-norming audit guard for clinical multipliers and ontology predicates.
+///
+/// Rejects `PRED_RACE_CORRECTION_MULTIPLIER` (or any race-correction / race-norming predicate)
+/// and rejects any non-identity (`multiplier_milli != 1000`) clinical race-adjustment multiplier.
+pub fn audit_anti_race_norming(multiplier_milli: u32, predicate_iri: &str) -> Result<(), String> {
+    let trimmed = predicate_iri.trim();
+    let lower = trimmed.to_ascii_lowercase();
+    if trimmed == PRED_RACE_CORRECTION_MULTIPLIER
+        || lower.contains("race_correction")
+        || lower.contains("racecorrection")
+        || lower.contains("race_norm")
+        || lower.contains("racenorm")
+        || lower.contains("race_multiplier")
+        || lower.contains("racemultiplier")
+    {
+        return Err(format!(
+            "anti-race-norming violation: prohibited clinical race-adjustment predicate '{trimmed}' rejected fail-closed"
+        ));
+    }
+    if multiplier_milli != 1000 {
+        return Err(format!(
+            "anti-race-norming violation: non-identity multiplier_milli={multiplier_milli} (expected 1000) for predicate '{trimmed}' rejected fail-closed"
+        ));
+    }
+    Ok(())
+}
 
 /// Active vault unlock posture determined by which PIN was entered at the Sanctuary gate.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
@@ -43,7 +178,8 @@ pub struct SanctuaryJournalEntry {
     pub ots_qecp_anchor: String,
 }
 
-/// Hardware-backed Dual-PIN Sanctuary Vault with plausible-deniability Duress Decoy slice.
+/// Hardware-backed Dual-PIN Sanctuary Vault with constant-shape 4-slot plausible-deniability layout
+/// (Real, Decoy, Reserved1, Reserved2 — each padded to `CONSTANT_SLOT_BYTES = 4096`).
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]
 pub struct SanctuaryDuressVault {
     pub principal_did: String,
@@ -53,6 +189,8 @@ pub struct SanctuaryDuressVault {
     pub active_specialist_leases_frozen: bool,
     pub true_sanctuary_entries: Vec<SanctuaryJournalEntry>,
     pub decoy_cover_entries: Vec<SanctuaryJournalEntry>,
+    /// Constant-shape 4-slot encrypted/padded layout: `[Real, Decoy, Reserved1, Reserved2]`.
+    pub slots: [ConstantShapeVaultSlot; CONSTANT_SLOT_COUNT],
 }
 
 impl Default for SanctuaryDuressVault {
@@ -67,11 +205,6 @@ impl Default for SanctuaryDuressVault {
 
 impl SanctuaryDuressVault {
     pub fn new_with_pins(principal_did: &str, normal_pin: &str, duress_pin: &str) -> Self {
-        let normal_pin_hash_hex =
-            sha256_hex(format!("SANCTUARY-NORMAL|{principal_did}|{normal_pin}").as_bytes());
-        let duress_decoy_pin_hash_hex =
-            sha256_hex(format!("SANCTUARY-DURESS|{principal_did}|{duress_pin}").as_bytes());
-
         let true_sanctuary_entries = vec![
             SanctuaryJournalEntry {
                 entry_id: "SANC-001".into(),
@@ -105,6 +238,43 @@ impl SanctuaryDuressVault {
             },
         ];
 
+        let slot_salt = |slot_idx: usize| -> [u8; 32] {
+            compute_entry_digest32(
+                format!("WELLFAIR-SLOT-SALT-V2|{principal_did}|slot={slot_idx}").as_bytes(),
+            )
+        };
+
+        let real_salt = slot_salt(0);
+        let decoy_salt = slot_salt(1);
+        let reserved1_salt = slot_salt(2);
+        let reserved2_salt = slot_salt(3);
+
+        let real_key = derive_salted_pin_key(principal_did, &real_salt, normal_pin, PIN_KDF_ITERATIONS);
+        let decoy_key = derive_salted_pin_key(principal_did, &decoy_salt, duress_pin, PIN_KDF_ITERATIONS);
+        let res1_key = derive_salted_pin_key(
+            principal_did,
+            &reserved1_salt,
+            "__RESERVED_SLOT_1_UNREACHABLE_ENTROPY__",
+            PIN_KDF_ITERATIONS,
+        );
+        let res2_key = derive_salted_pin_key(
+            principal_did,
+            &reserved2_salt,
+            "__RESERVED_SLOT_2_UNREACHABLE_ENTROPY__",
+            PIN_KDF_ITERATIONS,
+        );
+
+        let real_payload = serde_json::to_vec(&true_sanctuary_entries).unwrap_or_default();
+        let decoy_payload = serde_json::to_vec(&decoy_cover_entries).unwrap_or_default();
+
+        let real_slot = seal_constant_shape_slot(&real_salt, &real_key, &real_payload);
+        let decoy_slot = seal_constant_shape_slot(&decoy_salt, &decoy_key, &decoy_payload);
+        let reserved1_slot = seal_constant_shape_slot(&reserved1_salt, &res1_key, &[]);
+        let reserved2_slot = seal_constant_shape_slot(&reserved2_salt, &res2_key, &[]);
+
+        let normal_pin_hash_hex = real_slot.verifier_digest_hex.clone();
+        let duress_decoy_pin_hash_hex = decoy_slot.verifier_digest_hex.clone();
+
         Self {
             principal_did: principal_did.to_string(),
             normal_pin_hash_hex,
@@ -113,23 +283,47 @@ impl SanctuaryDuressVault {
             active_specialist_leases_frozen: false,
             true_sanctuary_entries,
             decoy_cover_entries,
+            slots: [real_slot, decoy_slot, reserved1_slot, reserved2_slot],
         }
     }
 
-    /// Evaluates a PIN entry against the Normal and Duress key slots in constant-shape flow.
+    /// Returns the serialized byte size of each of the 4 constant-shape slots
+    /// (`[Real, Decoy, Reserved1, Reserved2]`), proving byte-size indistinguishability.
+    pub fn constant_shape_slot_sizes(&self) -> [usize; CONSTANT_SLOT_COUNT] {
+        [
+            self.slots[0].padded_payload_bytes.len(),
+            self.slots[1].padded_payload_bytes.len(),
+            self.slots[2].padded_payload_bytes.len(),
+            self.slots[3].padded_payload_bytes.len(),
+        ]
+    }
+
+    /// Evaluates a PIN entry against all 4 constant-shape slots using salted iterated KDF and
+    /// constant-time digest comparison (constant work across Real, Decoy, Reserved1, Reserved2).
     /// If the Duress PIN is entered, transitions to `DuressDecoyCoverActive` and silently freezes
     /// all online specialist leases without displaying any alarm to a coercing observer.
     pub fn unlock_with_pin(&mut self, entered_pin: &str) -> SanctuaryUnlockPosture {
-        let try_normal = sha256_hex(
-            format!("SANCTUARY-NORMAL|{}|{}", self.principal_did, entered_pin).as_bytes(),
-        );
-        let try_duress = sha256_hex(
-            format!("SANCTUARY-DURESS|{}|{}", self.principal_did, entered_pin).as_bytes(),
-        );
+        let mut matched = [false; CONSTANT_SLOT_COUNT];
+        for (idx, slot) in self.slots.iter().enumerate() {
+            let salt_bytes = hex_decode(&slot.salt_hex).unwrap_or_default();
+            let mut salt = [0u8; 32];
+            if salt_bytes.len() == 32 {
+                salt.copy_from_slice(&salt_bytes);
+            }
+            let derived = derive_salted_pin_key(
+                &self.principal_did,
+                &salt,
+                entered_pin,
+                slot.kdf_iterations,
+            );
+            let candidate_verifier = slot_verifier_digest(&derived, &salt);
+            let expected_verifier = hex_decode(&slot.verifier_digest_hex).unwrap_or_default();
+            matched[idx] = ct_eq_bytes(&candidate_verifier, &expected_verifier);
+        }
 
-        if try_normal == self.normal_pin_hash_hex {
+        if matched[0] {
             self.posture = SanctuaryUnlockPosture::NormalSanctuaryUnlocked;
-        } else if try_duress == self.duress_decoy_pin_hash_hex {
+        } else if matched[1] {
             self.posture = SanctuaryUnlockPosture::DuressDecoyCoverActive;
             self.active_specialist_leases_frozen = true;
         } else {
@@ -428,4 +622,82 @@ pub fn builtin_delegated_chat_graph_agents() -> Vec<DelegatedNaturalPersonAgent>
             revoked: false,
         },
     ]
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn constant_shape_4_slot_vault_sizes_salted_kdf_and_ct_compare() {
+        let mut vault = SanctuaryDuressVault::default();
+        assert_eq!(
+            vault.constant_shape_slot_sizes(),
+            [
+                CONSTANT_SLOT_BYTES,
+                CONSTANT_SLOT_BYTES,
+                CONSTANT_SLOT_BYTES,
+                CONSTANT_SLOT_BYTES
+            ]
+        );
+        // Every slot must have distinct salt, identical KDF iteration count, and 64-char hex verifier.
+        let salts: std::collections::HashSet<_> =
+            vault.slots.iter().map(|s| s.salt_hex.as_str()).collect();
+        assert_eq!(salts.len(), CONSTANT_SLOT_COUNT);
+        for slot in &vault.slots {
+            assert_eq!(slot.kdf_iterations, PIN_KDF_ITERATIONS);
+            assert_eq!(slot.verifier_digest_hex.len(), 64);
+            assert_eq!(slot.padded_payload_bytes.len(), CONSTANT_SLOT_BYTES);
+        }
+
+        // Wrong PIN locks vault; duress PIN switches to cover and freezes leases; normal PIN unlocks.
+        assert_eq!(vault.unlock_with_pin("0000"), SanctuaryUnlockPosture::Locked);
+        assert!(vault.visible_entries().is_empty());
+
+        assert_eq!(
+            vault.unlock_with_pin("9911"),
+            SanctuaryUnlockPosture::DuressDecoyCoverActive
+        );
+        assert!(vault.active_specialist_leases_frozen);
+        assert_eq!(vault.visible_entries().len(), 1);
+
+        assert_eq!(
+            vault.unlock_with_pin("4210"),
+            SanctuaryUnlockPosture::NormalSanctuaryUnlocked
+        );
+        assert_eq!(vault.visible_entries().len(), 2);
+
+        // Constant-time comparison sanity checks
+        assert!(ct_eq_bytes(b"digest-equal", b"digest-equal"));
+        assert!(!ct_eq_bytes(b"digest-equal", b"digest-equa!"));
+        assert!(!ct_eq_bytes(b"short", b"longer"));
+    }
+
+    #[test]
+    fn audit_anti_race_norming_fails_closed_on_prohibited_predicate_or_non_identity_multiplier() {
+        // Identity multiplier on a neutral clinical predicate passes.
+        assert!(audit_anti_race_norming(
+            1000,
+            "https://wellfare.social/ns/clinical#directCreatinineClearance"
+        )
+        .is_ok());
+
+        // Prohibited PRED_RACE_CORRECTION_MULTIPLIER fails closed even at 1000 milli.
+        assert!(audit_anti_race_norming(1000, PRED_RACE_CORRECTION_MULTIPLIER).is_err());
+
+        // Case-insensitive race-norming predicate variants fail closed.
+        assert!(audit_anti_race_norming(1000, "urn:clinical:egfr_race_norming_factor").is_err());
+
+        // Any non-1000 multiplier fails closed even on an otherwise neutral predicate.
+        assert!(audit_anti_race_norming(
+            1159,
+            "https://wellfare.social/ns/clinical#egfrCalibrationFactor"
+        )
+        .is_err());
+        assert!(audit_anti_race_norming(
+            850,
+            "https://wellfare.social/ns/clinical#spirometryFev1Factor"
+        )
+        .is_err());
+    }
 }

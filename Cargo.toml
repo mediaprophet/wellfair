@@ -20,14 +20,14 @@ blitz-traits = { path = "../Aether/vendor/blitz/blitz-traits" }
 blitz-dom = { path = "../Aether/vendor/blitz/blitz-dom" }
 
 [patch."https://github.com/mediaprophet/etalon.git"]
-naga = { path = "../etalon/naga" }
-naga-types = { path = "../etalon/naga-types" }
+prism = { path = "../etalon/prism" }
+prism-types = { path = "../etalon/prism-types" }
 etalon = { path = "../etalon/etalon" }
 etalon-hal = { path = "../etalon/etalon-hal" }
 etalon-core = { path = "../etalon/etalon-core" }
 etalon-types = { path = "../etalon/etalon-types" }
 etalon-sync = { path = "../etalon/etalon-sync" }
-etalon-naga-bridge = { path = "../etalon/etalon-naga-bridge" }
+etalon-prism-bridge = { path = "../etalon/etalon-prism-bridge" }
 etalon-core-deps-apple = { path = "../etalon/etalon-core/platform-deps/apple" }
 etalon-core-deps-emscripten = { path = "../etalon/etalon-core/platform-deps/emscripten" }
 etalon-core-deps-linux-android-bsd = { path = "../etalon/etalon-core/platform-deps/linux-android-bsd" }
@@ -44,6 +44,15 @@ etalon-tensor = { path = "../etalon/crates/etalon-tensor" }
 etalon-wasm = { path = "../etalon/crates/etalon-wasm" }
 
 [patch."https://github.com/mediaprophet/vibe-script.git"]
+vibescript-abi = { path = "../qualiaDB/crates/vibescript-abi" }
+
+[patch."https://github.com/mediaprophet/qualiaDB.git"]
+qualia-app-contract = { path = "../qualiaDB/crates/qualia-app-contract" }
+qualia-audio = { path = "../qualiaDB/crates/qualia-audio" }
+qualia-cooperative-core = { path = "../qualiaDB/crates/qualia-cooperative-core" }
+qualia-core-db = { path = "../qualiaDB/crates/qualia-core-db" }
+qualia-inference-kernel = { path = "../qualiaDB/crates/qualia-inference-kernel" }
+vibe = { path = "../qualiaDB/crates/vibe" }
 vibescript-abi = { path = "../qualiaDB/crates/vibescript-abi" }
 
 # Canonical Webizen Debian native Cargo profiles (PLAN-WEBIZEN-DEBIAN-NATIVE-PROFILES-2026-11-26).

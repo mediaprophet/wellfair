@@ -5,6 +5,7 @@
 //! Copyright (c) 2026 Timothy Charles Holborn. All rights reserved.
 //! License: CC BY-NC-ND 4.0.
 
+use crate::anatomy_atlas_offline_index::AtlasMasterLedger;
 use serde::{Deserialize, Serialize};
 
 /// Prescribed or self-reported medication entry linked to RxNorm (`RxCUI`), WHO `ATC`, and `Bio2RDF`,
@@ -330,6 +331,15 @@ pub struct AtlasSystemWorkingSetEntry {
     pub q42_index_bytes: u64,
     pub zero_network_offline_only: bool,
     pub license: String,
+    /// Verified packet count for this system from the embedded 120-packet `atlas-master-ledger.json`.
+    #[serde(default)]
+    pub ledger_packet_count: usize,
+    /// Work-packet IDs (`AT-WP-001`..`AT-WP-120`) belonging to this system from the embedded ledger.
+    #[serde(default)]
+    pub ledger_packet_ids: Vec<String>,
+    /// Aggregate `.hmc` byte size across all packets for this system reported in the embedded ledger.
+    #[serde(default)]
+    pub ledger_hmc_total_bytes: u64,
 }
 
 /// Non-destructive `IOVR` instance override coupling RK4 `PK/PD` concentrations onto `.hmc` organs
@@ -371,8 +381,18 @@ pub struct AtlasWorkingSetPlan {
 }
 
 /// Returns the complete 11-System (`S01`–`S11`) clean-title offline `.hmc` + `.q42` atlas index
-/// (`qualia://wellfair/atlas/v1/S01`..`S11`), replacing all `10d://wellfair/hra/*` and `lod.humanatlas.io` stubs.
+/// (`qualia://wellfair/atlas/v1/S01`..`S11`), wired directly to the embedded 120-packet
+/// `atlas-master-ledger.json` via [`AtlasMasterLedger::load_embedded`].
 pub fn builtin_atlas_systems_s01_to_s11() -> Vec<AtlasSystemWorkingSetEntry> {
+    let ledger = AtlasMasterLedger::load_embedded()
+        .expect("embedded 120-packet atlas-master-ledger.json must pass clean-title invariants");
+    atlas_systems_from_ledger(&ledger)
+}
+
+/// Builds the 11-System (`S01`–`S11`) working-set entries from a verified [`AtlasMasterLedger`],
+/// deriving packet counts, packet IDs, aggregate `.hmc` byte sizes, ontology roots, offline flags,
+/// and licensing directly from the ledger's 120 work packets.
+pub fn atlas_systems_from_ledger(ledger: &AtlasMasterLedger) -> Vec<AtlasSystemWorkingSetEntry> {
     struct Spec {
         id: &'static str,
         title: &'static str,
@@ -509,17 +529,52 @@ pub fn builtin_atlas_systems_s01_to_s11() -> Vec<AtlasSystemWorkingSetEntry> {
     ];
 
     let mut page_offset = 4096_u64;
-    let mut entries = Vec::with_capacity(SPECS.len());
-    for s in SPECS {
+    let mut entries = Vec::with_capacity(ledger.systems_covered.len());
+    for sys_id in &ledger.systems_covered {
+        let s = SPECS
+            .iter()
+            .find(|spec| spec.id == sys_id.as_str())
+            .unwrap_or_else(|| panic!("ledger system '{sys_id}' missing biophysical profile"));
+
+        let sys_packets: Vec<_> = ledger
+            .packets
+            .iter()
+            .filter(|p| p.system_id == *sys_id)
+            .collect();
+        let ledger_packet_count = ledger
+            .system_packet_counts
+            .get(sys_id)
+            .copied()
+            .unwrap_or(sys_packets.len());
+        let ledger_packet_ids: Vec<String> = sys_packets
+            .iter()
+            .map(|p| p.packet_id.clone())
+            .collect();
+        let ledger_hmc_total_bytes: u64 = sys_packets
+            .iter()
+            .filter_map(|p| p.hmc_bytes)
+            .sum();
+
+        let mut fma_uberon_roots: Vec<String> = s.roots.iter().map(|v| (*v).to_string()).collect();
+        for pkt in &sys_packets {
+            for root in &pkt.fma_uberon_roots {
+                if !fma_uberon_roots.iter().any(|existing| existing.starts_with(root.as_str())) {
+                    fma_uberon_roots.push(root.clone());
+                }
+            }
+        }
+
+        let zero_network_offline_only =
+            !sys_packets.is_empty() && sys_packets.iter().all(|p| p.zero_network_offline_only);
         let q42_index_bytes = 16_384_u64;
         let stride = s.klod[0] + s.klod[1] + s.klod[2] + s.klod[3] + q42_index_bytes;
         entries.push(AtlasSystemWorkingSetEntry {
-            system_id: s.id.to_string(),
+            system_id: sys_id.clone(),
             title: s.title.to_string(),
-            atlas_uri: format!("qualia://wellfair/atlas/v1/{}", s.id),
-            q42_index_uri: format!("qualia://wellfair/atlas/v1/{}/index.q42", s.id),
-            emf_v4_spectral_uri: format!("qualia://wellfair/atlas/v1/{}/field.emf", s.id),
-            fma_uberon_roots: s.roots.iter().map(|v| (*v).to_string()).collect(),
+            atlas_uri: format!("qualia://wellfair/atlas/v1/{sys_id}"),
+            q42_index_uri: format!("qualia://wellfair/atlas/v1/{sys_id}/index.q42"),
+            emf_v4_spectral_uri: format!("qualia://wellfair/atlas/v1/{sys_id}/field.emf"),
+            fma_uberon_roots,
             cell_types_cl: s.cl.iter().map(|v| (*v).to_string()).collect(),
             biomarkers_hgnc: s.hgnc.iter().map(|v| (*v).to_string()).collect(),
             cavity_sdf_phi: s.phi,
@@ -528,8 +583,11 @@ pub fn builtin_atlas_systems_s01_to_s11() -> Vec<AtlasSystemWorkingSetEntry> {
             page_aligned_offset: page_offset,
             klod_byte_lengths: s.klod,
             q42_index_bytes,
-            zero_network_offline_only: true,
-            license: "CC-BY-NC-ND-4.0".to_string(),
+            zero_network_offline_only,
+            license: ledger.license.clone(),
+            ledger_packet_count,
+            ledger_packet_ids,
+            ledger_hmc_total_bytes,
         });
         page_offset += ((stride + 4095) / 4096) * 4096;
     }
@@ -730,8 +788,10 @@ mod tests {
 
     #[test]
     fn all_eleven_systems_are_offline_clean_title_and_page_aligned() {
+        let ledger = AtlasMasterLedger::load_embedded().expect("embedded ledger valid");
         let systems = builtin_atlas_systems_s01_to_s11();
         assert_eq!(systems.len(), 11);
+        let mut total_ledger_packets = 0usize;
         for (idx, sys) in systems.iter().enumerate() {
             assert_eq!(sys.system_id, format!("S{:02}", idx + 1));
             assert!(sys.atlas_uri.starts_with("qualia://wellfair/atlas/v1/S"));
@@ -742,7 +802,13 @@ mod tests {
             assert!(sys.zero_network_offline_only);
             assert_eq!(sys.license, "CC-BY-NC-ND-4.0");
             assert!(sys.l6_quantum_chemistry_note.contains("L6QuantumPhysics"));
+            let expected_count = ledger.system_packet_counts[&sys.system_id];
+            assert_eq!(sys.ledger_packet_count, expected_count);
+            assert_eq!(sys.ledger_packet_ids.len(), expected_count);
+            assert!(sys.ledger_hmc_total_bytes > 0);
+            total_ledger_packets += sys.ledger_packet_count;
         }
+        assert_eq!(total_ledger_packets, 120);
     }
 
     #[test]
