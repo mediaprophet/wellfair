@@ -6,11 +6,11 @@ from pathlib import Path
 
 def main():
     root = Path(__file__).parent.parent
-    # Only bundle what is actually required for the app + the curated lightweight 3D assets.
-    # Heavy 3D models must live in vendor/hologram/ (and be listed in manifest.json if present).
+    # Only bundle what is actually required for the app + the curated lightweight Characterized Form spatial models.
+    # Heavy spatial models must live in vendor/hologram/ (and be listed in manifest.json if present).
     directories = ["ui", "src", "config", "data/demo", "vendor"]
 
-    # 3D hologram asset manifest (strongly recommended for keeping the PWA small).
+    # Spatial hologram Characterized Form manifest (strongly recommended for keeping the PWA small).
     # Generate this automatically by running: python scripts/prepare_hologram_models.py
     HOLOGRAM_MANIFEST = root / "vendor" / "hologram" / "manifest.json"
     hologram_whitelist = None
@@ -45,7 +45,7 @@ def main():
             # Exclude large demo data files that are not essential for core PWA demo
             if rel_path.startswith("data/demo/") and (rel_path.endswith(".pkl") or "full" in rel_path.lower()):
                 continue
-            # Skip very large individual files unless they are critical 3D assets (pre-read check)
+            # Skip very large individual files unless they are critical Characterized Form spatial models (pre-read check)
             try:
                 if path.stat().st_size > 10 * 1024 * 1024 and not rel_path.startswith("vendor/hologram/"):
                     continue
@@ -135,7 +135,7 @@ def main():
 
     print(f"   Total files packaged: {len(stlite_files)}")
 
-    # Post-build size audit for 3D assets (helps catch accidental bloat)
+    # Post-build size audit for Characterized Form spatial models (helps catch accidental bloat)
     hologram_size = 0
     for rel_path, content in stlite_files.items():
         if rel_path.startswith("vendor/hologram/") and not rel_path.endswith(".json"):

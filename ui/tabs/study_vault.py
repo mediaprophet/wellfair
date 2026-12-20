@@ -43,7 +43,7 @@ def render_study_vault(dark_mode: bool):
     t_forms, t_research, t_share = st.tabs([
         "📋 Structured Diagnostic Forms",
         "📚 Clinical Research & Hypotheses",
-        "🔐 Sovereign Peer Sharing"
+        "🔐 Fiduciary Peer Sharing"
     ])
     
     # ------------------ TAB 1: DIAGNOSTIC FORMS ------------------
@@ -118,7 +118,7 @@ def render_study_vault(dark_mode: bool):
             
             # Save completed form
             if st.button("💾 Save Score to Diagnostic Timeline", type="primary"):
-                st.success(f"Score of {score} successfully saved to sovereign timeline.")
+                st.success(f"Score of {score} successfully saved to personal fiduciary timeline.")
 
     # ------------------ TAB 2: RESEARCH & HYPOTHESES ------------------
     with t_research:

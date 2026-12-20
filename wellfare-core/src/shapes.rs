@@ -57,6 +57,72 @@ const SHAPES: &[(&str, &str, &str)] = &[
     ),
 ];
 
+/// Fiduciary, belonging-dignity, supportive-instrument, and SpatialLens SHACL-equivalent
+/// SPARQL ASK constraints (Lexicon v1.9 Shapes 1, 2A, 2B, 3).
+const FIDUCIARY_SHAPES: &[(&str, &str, &str)] = &[
+    (
+        "qctx:human-belonging-no-blood-quantum",
+        "Blood-quantum fractions are prohibited on qdb:NaturalPerson",
+        "ASK { ?p a <https://ns.civics.au/qualiadb/core#NaturalPerson> ; \
+                  <https://ns.civics.au/qualiadb/infosphere-layers#bloodQuantumFraction> ?v }",
+    ),
+    (
+        "qctx:human-belonging-no-racial-checkbox",
+        "Mutually-exclusive racial checkboxes are prohibited on qdb:NaturalPerson",
+        "ASK { ?p a <https://ns.civics.au/qualiadb/core#NaturalPerson> ; \
+                  <https://ns.civics.au/qualiadb/infosphere-layers#exclusiveRacialCheckbox> ?v }",
+    ),
+    (
+        "qdb:natural-person-no-owl-thing-or-sameas",
+        "Living persons must not be typed as owl:Thing/owl:Class or linked via owl:sameAs",
+        "ASK { ?p a <https://ns.civics.au/qualiadb/core#NaturalPerson> . \
+               FILTER ( \
+                 EXISTS { ?p a <http://www.w3.org/2002/07/owl#Thing> } \
+                 || EXISTS { ?p a <http://www.w3.org/2002/07/owl#Class> } \
+                 || EXISTS { ?p <http://www.w3.org/2002/07/owl#sameAs> ?o } \
+                 || EXISTS { ?s <http://www.w3.org/2002/07/owl#sameAs> ?p } \
+               ) }",
+    ),
+    (
+        "qtool:supportive-instrument-suitability",
+        "SupportiveInstrument must preserve human discretion, use a supportive posture, and refrain from decrees or behavioral qualia scoring",
+        "ASK { ?t a <https://ns.civics.au/qualiadb/tool-modality#SupportiveInstrument> . \
+               FILTER ( \
+                 NOT EXISTS { ?t <https://ns.civics.au/qualiadb/tool-modality#preservesHumanDiscretion> true } \
+                 || EXISTS { ?t <https://ns.civics.au/qualiadb/tool-modality#issuesUnappealableHumanDecree> true } \
+                 || EXISTS { ?t <https://ns.civics.au/qualiadb/relational-qualia#extractsBehavioralScoreFromQualia> ?score } \
+                 || NOT EXISTS { \
+                   ?t <https://ns.civics.au/qualiadb/tool-modality#interactionPosture> ?posture . \
+                   FILTER(?posture IN (\"supportive-proposal\", \"transparent-verification\", \"artisanal-instrument\", \"fiduciary-stewardship\")) \
+                 } \
+               ) }",
+    ),
+    (
+        "qtool:service-correspondence-integrity",
+        "PurposeBoundedServiceActivity must disclose agent involvement, bind a PurposeLimitationCharter via odrl:hasPolicy, record prov:wasAssociatedWith, and prohibit adversarial provocation",
+        "ASK { ?a a <https://ns.civics.au/qualiadb/tool-modality#PurposeBoundedServiceActivity> . \
+               FILTER ( \
+                 NOT EXISTS { ?a <https://ns.civics.au/qualiadb/tool-modality#disclosedAgentInvolvement> true } \
+                 || NOT EXISTS { ?a <http://www.w3.org/ns/odrl/2/hasPolicy> ?pol . ?pol a <https://ns.civics.au/qualiadb/tool-modality#PurposeLimitationCharter> } \
+                 || NOT EXISTS { ?a <http://www.w3.org/ns/prov#wasAssociatedWith> ?actor } \
+                 || EXISTS { ?a <https://ns.civics.au/qualiadb/tool-modality#employsAdversarialProvocationElicitation> true } \
+               ) }",
+    ),
+    (
+        "qdb:spatial-lens-hospitality",
+        "SpatialLens must be governed by an InformaticsFiduciary, declare a valid sensorySafetyMode, and provide PageLens_and_MapLens fallback",
+        "ASK { ?l a <https://ns.civics.au/qualiadb/core#SpatialLens> . \
+               FILTER ( \
+                 NOT EXISTS { ?l <https://ns.civics.au/qualiadb/core#governedByFiduciary> ?f . ?f a <https://ns.civics.au/webizen/fiduciary#InformaticsFiduciary> } \
+                 || NOT EXISTS { \
+                   ?l <https://ns.civics.au/qualiadb/core#sensorySafetyMode> ?m . \
+                   FILTER(?m IN (\"serene-hospitality-default\", \"gentle-contemplative\", \"intergenerational-high-clarity\", \"research-full-telemetry\")) \
+                 } \
+                 || NOT EXISTS { ?l <https://ns.civics.au/qualiadb/core#providesFallbackLens> \"PageLens_and_MapLens\" } \
+               ) }",
+    ),
+];
+
 pub struct ValidationReport {
     pub violations: Vec<ShapeViolation>,
     pub checked: usize,
@@ -82,13 +148,11 @@ impl ValidationReport {
     }
 }
 
-/// Validate a Turtle document against all registered shapes.
-/// Returns a report; individual shape errors are non-fatal (store is rebuilt per check).
-pub fn validate_turtle(turtle_data: &str) -> ValidationReport {
+fn run_shape_suite(shapes: &[(&'static str, &'static str, &'static str)], turtle_data: &str) -> ValidationReport {
     let prefixes = generate_rdf_prefixes();
     let mut violations = Vec::new();
 
-    for (shape_id, message, ask_query) in SHAPES {
+    for (shape_id, message, ask_query) in shapes {
         let mut store = match HealthStore::new() {
             Ok(s) => s,
             Err(_) => continue,
@@ -102,8 +166,23 @@ pub fn validate_turtle(turtle_data: &str) -> ValidationReport {
 
     ValidationReport {
         violations,
-        checked: SHAPES.len(),
+        checked: shapes.len(),
     }
+}
+
+/// Validate a Turtle document against all registered health and fiduciary shapes.
+/// Returns a report; individual shape errors are non-fatal (store is rebuilt per check).
+pub fn validate_turtle(turtle_data: &str) -> ValidationReport {
+    let mut health_report = run_shape_suite(SHAPES, turtle_data);
+    let fiduciary_report = run_shape_suite(FIDUCIARY_SHAPES, turtle_data);
+    health_report.violations.extend(fiduciary_report.violations);
+    health_report.checked += fiduciary_report.checked;
+    health_report
+}
+
+/// Validate a Turtle document against the humanitarian/fiduciary SHACL-via-SPARQL shapes.
+pub fn validate_fiduciary_turtle(turtle_data: &str) -> ValidationReport {
+    run_shape_suite(FIDUCIARY_SHAPES, turtle_data)
 }
 
 #[cfg(test)]

@@ -265,7 +265,7 @@ def render_sanctuary_mode(dark_mode: bool):
 <span style="font-size:0.72rem;color:{status_color};font-weight:700;background:rgba(239,68,68,0.12);padding:2px 8px;border-radius:20px;">{item["status"]}</span>
 </div>
 <div style="font-size:0.82rem;color:{cc['muted']};margin-top:4px;"><b style="color:{cc['text']};">Query:</b> {item["query"]}</div>
-<div style="font-size:0.78rem;color:{cc['muted']};margin-top:4px;"><b style="color:{cc['text']};">Sovereign Action:</b> {item["action_taken"]}</div>
+<div style="font-size:0.78rem;color:{cc['muted']};margin-top:4px;"><b style="color:{cc['text']};">Fiduciary Action:</b> {item["action_taken"]}</div>
 </div>""",
                     unsafe_allow_html=True
                 )
@@ -381,7 +381,7 @@ incoherent_timeline(Claim, Record) :-
   "type": ["VerifiablePresentation"],
   "verifiableCredential": {
     "id": "urn:uuid:7c3ae128-48b9-4a9f-8898-192a831bca3d",
-    "type": ["SovereignHealthAssertionCredential"],
+    "type": ["FiduciaryHealthAssertionCredential"],
     "issuer": "did:key:z6MkgTsvK8sPec...",
     "issuanceDate": "2026-05-28T18:43:00Z",
     "credentialSubject": {

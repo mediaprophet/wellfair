@@ -11,7 +11,7 @@ def render_case_management(dark_mode: bool, normalized: dict):
     
     render_info_banner(
         title="Case Files & Claims Engine",
-        body='Group symptoms, Samsung Health measurements, clinical documentation, and tasks under self-sovereign <b>Case Files</b>. Use these to support a health hypothesis, belief, or diagnostic requirement (e.g., Sleep Apnea evaluation, routine checks, or interval lab tests). All Case Files default to <b>Strict Privacy Mode (Mode A)</b>.',
+        body='Group symptoms, Samsung Health measurements, clinical documentation, and tasks under fiduciary-stewarded <b>Case Files</b>. Use these to support a health hypothesis, belief, or diagnostic requirement (e.g., Sleep Apnea evaluation, routine checks, or interval lab tests). All Case Files default to <b>Strict Privacy Mode (Mode A)</b>.',
         accent_color="#0d9488",
         icon="📂",
         dark_mode=dark_mode,

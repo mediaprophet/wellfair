@@ -126,9 +126,25 @@ pub fn vault_biometrics_to_turtle(json: &str) -> Result<String, JsValue> {
 // SHACL-VIA-SPARQL VALIDATION
 // ==========================================
 
-/// Validate a Turtle document against all registered health shapes.
+/// Validate a Turtle document against all registered health and fiduciary shapes.
 /// Returns JSON: {"valid":bool,"checked":N,"violations":[{"shape":"...","message":"..."}]}
 #[wasm_bindgen]
 pub fn validate_health_turtle(turtle: &str) -> String {
     validate_turtle(turtle).to_json()
+}
+
+/// Validate a Turtle document specifically against humanitarian/fiduciary SHACL shapes.
+#[wasm_bindgen]
+pub fn validate_fiduciary_turtle_json(turtle: &str) -> String {
+    crate::shapes::validate_fiduciary_turtle(turtle).to_json()
+}
+
+/// Serialize a JSON InformaticsFiduciaryVault descriptor to canonical v1.9 Turtle.
+#[wasm_bindgen]
+pub fn fiduciary_vault_to_turtle(json: &str) -> Result<String, JsValue> {
+    let vault: crate::fiduciary::InformaticsFiduciaryVault =
+        serde_json::from_str(json).map_err(|e| JsValue::from_str(&e.to_string()))?;
+    vault
+        .to_turtle()
+        .map_err(|e| JsValue::from_str(&e.to_string()))
 }

@@ -9,6 +9,7 @@ pub fn generate_rdf_prefixes() -> String {
          @prefix qudt:     <http://qudt.org/schema/qudt/> .\n\
          @prefix qudt-unit:<http://qudt.org/vocab/unit/> .\n\
          @prefix prov:     <http://www.w3.org/ns/prov#> .\n\
+         @prefix odrl:     <http://www.w3.org/ns/odrl/2/> .\n\
          @prefix xsd:      <http://www.w3.org/2001/XMLSchema#> .\n\
          @prefix rdf:      <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n\
          @prefix rdfs:     <http://www.w3.org/2000/01/rdf-schema#> .\n\
@@ -19,7 +20,14 @@ pub fn generate_rdf_prefixes() -> String {
          @prefix ccf:      <http://purl.org/ccf/> .\n\
          @prefix uberon:   <http://purl.obolibrary.org/obo/UBERON_> .\n\
          @prefix cl:       <http://purl.obolibrary.org/obo/CL_> .\n\
-         @prefix hra:      <https://purl.humanatlas.io/> .\n\n"
+         @prefix hra:      <https://purl.humanatlas.io/> .\n\
+         @prefix webizen:  <https://ns.civics.au/webizen/fiduciary#> .\n\
+         @prefix qctx:     <https://ns.civics.au/qualiadb/infosphere-layers#> .\n\
+         @prefix qdb:      <https://ns.civics.au/qualiadb/core#> .\n\
+         @prefix qrel:     <https://ns.civics.au/qualiadb/relations#> .\n\
+         @prefix qqualia:  <https://ns.civics.au/qualiadb/relational-qualia#> .\n\
+         @prefix qtool:    <https://ns.civics.au/qualiadb/tool-modality#> .\n\
+         @prefix qprod:    <https://ns.civics.au/qualiadb/production#> .\n\n"
     )
 }
 

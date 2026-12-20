@@ -13,7 +13,7 @@ def render_social_work(dark_mode: bool):
     st.markdown("## 🤝 Social Work & Assistance Vault")
     
     render_info_banner(
-        title="Social Support Systems & Sovereign Documentation",
+        title="Social Support Systems & Fiduciary Documentation",
         body="Track housing, food, and financial assistance programs. Securely store and audit government letters, review notices, and social security benefit payments in your RDF-Star graph.",
         accent_color="#0d9488",
         icon="🤝",
@@ -28,7 +28,7 @@ def render_social_work(dark_mode: bool):
                 "id": "need-1",
                 "category": AssistanceCategory.HOUSING,
                 "urgency": UrgencyLevel.HIGH,
-                "description": "Sovereign transitional housing request submitted. Referral active for public housing allocation.",
+                "description": "Personal-agency transitional housing request submitted. Referral active for public housing allocation.",
                 "date_logged": now - timedelta(days=12),
                 "status": AssistanceStatus.PROGRAM_ACTIVE,
                 "provider_name": "Link Housing NSW",

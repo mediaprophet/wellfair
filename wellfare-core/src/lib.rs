@@ -1,3 +1,4 @@
+pub mod fiduciary;
 pub mod models;
 pub mod parser;
 pub mod rdf;

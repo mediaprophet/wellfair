@@ -67,7 +67,7 @@ def render_psychiatric_assessments(dark_mode: bool):
             "🛡️ Assessment Vault",
             "Upload completed screening forms (PDF), review results over time, and "
             "prepare structured RDF data for your Personal Health Record.  "
-            "All data stays under your sovereign control.",
+            "All data stays under your fiduciary control and human agency.",
             "#6366f1",
         ),
         unsafe_allow_html=True,
