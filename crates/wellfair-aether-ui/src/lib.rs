@@ -3,7 +3,12 @@
 //! Copyright (c) 2026 Timothy Charles Holborn. All rights reserved.
 //! License: CC BY-NC-ND 4.0.
 
+pub mod fiduciary_views;
+
 use aether::prelude::*;
+use fiduciary_views::{
+    BelongingAndFiduciaryVaultPanel, SereneHospitalityLensBar, WellfairHospitalityState,
+};
 use poet_aether_ui::bodies::ontology::{
     ForensicInvestigationStudioBay, OntologyBody, VerifiablePdfPrinterStudioBay,
 };
@@ -54,10 +59,11 @@ pub enum WellfairStageTab {
     ConfidentialNymWallet,
     SanctuaryStagingImportersAndQdpMail,
     FiduciaryDirectoryAndCrossQapInterchange,
+    BelongingAndSereneHospitality,
 }
 
 impl WellfairStageTab {
-    pub const ALL: [Self; 10] = [
+    pub const ALL: [Self; 11] = [
         Self::SanctuaryAndDuressGate,
         Self::TelehealthAndRppgStudio,
         Self::Hra10dAnatomyAndN3Rules,
@@ -68,6 +74,7 @@ impl WellfairStageTab {
         Self::ConfidentialNymWallet,
         Self::SanctuaryStagingImportersAndQdpMail,
         Self::FiduciaryDirectoryAndCrossQapInterchange,
+        Self::BelongingAndSereneHospitality,
     ];
 
     pub fn label(self) -> &'static str {
@@ -82,6 +89,7 @@ impl WellfairStageTab {
             Self::ConfidentialNymWallet => "8. 💳 Confidential Nym Wallet",
             Self::SanctuaryStagingImportersAndQdpMail => "9. 📥 Sanctuary Staging Importers & QDP Mail",
             Self::FiduciaryDirectoryAndCrossQapInterchange => "10. 🏛️ Fiduciary Profiles, Values & Cross-Qap",
+            Self::BelongingAndSereneHospitality => "11. 🌿 Belonging Vault & Serene Lenses",
         }
     }
 }
@@ -108,6 +116,7 @@ pub fn WellfairAppWorkbench() -> Element {
         )
     });
     let mut civics_status_banner = use_signal(String::new);
+    let hospitality_state = use_signal(WellfairHospitalityState::serene_default);
     let wb = use_signal(Workbench::new);
 
     let current_vault = vault();
@@ -157,6 +166,9 @@ pub fn WellfairAppWorkbench() -> Element {
                     span { style: BADGE_CYAN, "♥ rPPG {current_call.latest_rppg.heart_rate_bpm:.1} BPM · HRV {current_call.latest_rppg.hrv_rmssd_ms:.1}ms · Resp {current_call.latest_rppg.respiration_breaths_per_min:.1} BrPM" }
                 }
             }
+
+            // Serene Hospitality Default Toggle & 1-Click Page / Map / Spatial Lens Bar
+            SereneHospitalityLensBar { state: hospitality_state }
 
             // 8-Stage Navigation Bar (Desktop & Touch Mobile Responsive)
             nav {
@@ -1030,6 +1042,10 @@ pub fn WellfairAppWorkbench() -> Element {
                                 }
                             }
                         }
+                    },
+
+                    WellfairStageTab::BelongingAndSereneHospitality => rsx! {
+                        BelongingAndFiduciaryVaultPanel { hospitality: hospitality_state }
                     },
                 }
             }

@@ -1,0 +1,192 @@
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix sh:      <http://www.w3.org/ns/shacl#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix odrl:    <http://www.w3.org/ns/odrl/2/> .
+@prefix webizen: <https://ns.civics.au/webizen/fiduciary#> .
+@prefix qrel:    <https://ns.civics.au/qualiadb/relations#> .
+@prefix qctx:    <https://ns.civics.au/qualiadb/infosphere-layers#> .
+@prefix qqualia: <https://ns.civics.au/qualiadb/relational-qualia#> .
+@prefix qtool:   <https://ns.civics.au/qualiadb/tool-modality#> .
+@prefix qdb:     <https://ns.civics.au/qualiadb/core#> .
+
+# ===========================================================================
+# WellFair v1.9 Human Belonging, Four-Way EIS Firewall, Non-Extractive Qualia
+# & Supportive Tool SHACL Validation Shapes (WP-V19-01)
+#
+# Copyright (c) 2026 Timothy Charles Holborn — CC BY-NC-ND 4.0
+# Named PropertyShapes / NodeShapes only (zero nested blank nodes).
+# owl:Thing and owl:sameAs appear strictly inside named sh:not guards.
+# ===========================================================================
+
+qdb:WellfairV19BelongingAndFiduciaryShapes
+    dcterms:title "WellFair v1.9 Belonging, EIS, Qualia & Fiduciary SHACL Shapes"@en ;
+    dcterms:rights "Copyright (c) 2026 Timothy Charles Holborn — CC BY-NC-ND 4.0"@en .
+
+# Shared Named Negative Guard Shapes
+qdb:NotOwlThingShape a sh:NodeShape ;
+    sh:class owl:Thing .
+
+qdb:HasOwlSameAsGuardShape a sh:NodeShape ;
+    sh:property qdb:HasOwlSameAsGuard-prop .
+
+qdb:HasOwlSameAsGuard-prop a sh:PropertyShape ;
+    sh:path owl:sameAs ;
+    sh:minCount 1 .
+
+# 1. NaturalPerson Anti-Capture Guardrail
+qdb:NaturalPersonAntiCaptureShape a sh:NodeShape ;
+    sh:targetClass qdb:NaturalPerson ;
+    sh:not qdb:NotOwlThingShape ;
+    sh:not qdb:HasOwlSameAsGuardShape ;
+    sh:message "A NaturalPerson MUST NOT be typed owl:Thing or linked via owl:sameAs."@en .
+
+# 2. Additive HumanBelongingContinuum & Anti-Essentialism Guardrail
+qctx:HumanBelongingDignityShape a sh:NodeShape ;
+    sh:targetClass qdb:NaturalPerson ;
+    sh:not qctx:HasBloodQuantumGuardShape ;
+    sh:not qctx:HasExclusiveRacialCheckboxGuardShape ;
+    sh:property qctx:HumanBelonging-stewardedByFiduciary ;
+    sh:message "Human belonging across all five additive facets (AncestralBioregionalLineage, CustodialKnowledgeStewardship, NatalAndLivedBelonging, KinshipOfLoveAndNurture, DevelopmentalNurtureWeave) MUST remain under Webizen fiduciary custody and prohibit blood-quantum fractions and exclusive racial checkboxes."@en .
+
+qctx:HasBloodQuantumGuardShape a sh:NodeShape ;
+    sh:property qctx:HasBloodQuantumGuard-prop .
+
+qctx:HasBloodQuantumGuard-prop a sh:PropertyShape ;
+    sh:path qctx:bloodQuantumFraction ;
+    sh:minCount 1 .
+
+qctx:HasExclusiveRacialCheckboxGuardShape a sh:NodeShape ;
+    sh:property qctx:HasExclusiveRacialCheckboxGuard-prop .
+
+qctx:HasExclusiveRacialCheckboxGuard-prop a sh:PropertyShape ;
+    sh:path qctx:exclusiveRacialCheckbox ;
+    sh:minCount 1 .
+
+qctx:HumanBelonging-stewardedByFiduciary a sh:PropertyShape ;
+    sh:path qdb:stewardedByFiduciary ;
+    sh:class webizen:InformaticsFiduciary ;
+    sh:maxCount 1 .
+
+# 3. Four-Way Enumerated Identity State (EIS) Anti-Capture Firewall
+qdb:EnumeratedIdentityStateShape a sh:NodeShape ;
+    sh:targetClass qdb:EnumeratedIdentityState ;
+    sh:property qdb:EIS-cryptoIdentifiers ;
+    sh:property qdb:EIS-entityCentricDataset ;
+    sh:property qdb:EIS-stewardedByFiduciary ;
+    sh:not qdb:HasCommercialPlatformOwnerGuardShape ;
+    sh:not qdb:HasOwlSameAsGuardShape ;
+    sh:not qdb:NotOwlThingShape ;
+    sh:message "An EnumeratedIdentityState (EIS) requires >= 2 cryptographic IdentifierInstruments, >= 1 entity-centric dataset, webizen:InformaticsFiduciary stewardship, and zero commercial platform ownership claims."@en .
+
+qdb:EIS-cryptoIdentifiers a sh:PropertyShape ;
+    sh:path qrel:supportedByCryptoIdentifier ;
+    sh:class qdb:IdentifierInstrument ;
+    sh:minCount 2 .
+
+qdb:EIS-entityCentricDataset a sh:PropertyShape ;
+    sh:path qrel:bindsEntityCentricDataset ;
+    sh:minCount 1 .
+
+qdb:EIS-stewardedByFiduciary a sh:PropertyShape ;
+    sh:path qdb:stewardedByFiduciary ;
+    sh:class webizen:InformaticsFiduciary ;
+    sh:minCount 1 .
+
+qdb:HasCommercialPlatformOwnerGuardShape a sh:NodeShape ;
+    sh:property qdb:HasCommercialPlatformOwnerGuard-prop .
+
+qdb:HasCommercialPlatformOwnerGuard-prop a sh:PropertyShape ;
+    sh:path qdb:commercialPlatformOwner ;
+    sh:minCount 1 .
+
+# 4. Non-Extractive qqualia:* & Supportive qtool:* Modality Guardrail
+qtool:SupportiveToolSuitabilityShape a sh:NodeShape ;
+    sh:targetClass qtool:SupportiveInstrument ;
+    sh:property qtool:SupportiveTool-interactionPosture ;
+    sh:property qtool:SupportiveTool-preservesHumanDiscretion ;
+    sh:not qtool:IssuesUnappealableDecreeGuardShape ;
+    sh:not qtool:ExtractsBehavioralScoreGuardShape ;
+    sh:message "Every SupportiveInstrument MUST preserve human discretion and appeal, and prohibit authoritarian decrees or behavioral scoring from relational qualia."@en .
+
+qtool:SupportiveTool-interactionPosture a sh:PropertyShape ;
+    sh:path qtool:interactionPosture ;
+    sh:in "supportive-proposal" , "transparent-verification" , "artisanal-instrument" , "fiduciary-stewardship" ;
+    sh:minCount 1 .
+
+qtool:SupportiveTool-preservesHumanDiscretion a sh:PropertyShape ;
+    sh:path qtool:preservesHumanDiscretion ;
+    sh:hasValue true ;
+    sh:minCount 1 .
+
+qtool:IssuesUnappealableDecreeGuardShape a sh:NodeShape ;
+    sh:property qtool:IssuesUnappealableDecreeGuard-prop .
+
+qtool:IssuesUnappealableDecreeGuard-prop a sh:PropertyShape ;
+    sh:path qtool:issuesUnappealableHumanDecree ;
+    sh:minCount 1 ;
+    sh:hasValue true .
+
+qtool:ExtractsBehavioralScoreGuardShape a sh:NodeShape ;
+    sh:property qtool:ExtractsBehavioralScoreGuard-prop .
+
+qtool:ExtractsBehavioralScoreGuard-prop a sh:PropertyShape ;
+    sh:path qqualia:extractsBehavioralScoreFromQualia ;
+    sh:minCount 1 .
+
+# 5. Service Correspondence Disclosure & PurposeLimitationCharter Shape
+qtool:ServiceCorrespondenceIntegrityShape a sh:NodeShape ;
+    sh:targetClass qtool:PurposeBoundedServiceActivity ;
+    sh:property qtool:ServiceCorr-disclosedInvolvement ;
+    sh:property qtool:ServiceCorr-purposeCharter ;
+    sh:property qtool:ServiceCorr-associatedAgent ;
+    sh:not qtool:AdversarialProvocationGuardShape ;
+    sh:message "Agent-assisted human correspondence MUST disclose AI involvement, bind to an explicit qtool:PurposeLimitationCharter (odrl:Policy), and prohibit provocative elicitation."@en .
+
+qtool:ServiceCorr-disclosedInvolvement a sh:PropertyShape ;
+    sh:path qtool:disclosedAgentInvolvement ;
+    sh:hasValue true ;
+    sh:minCount 1 .
+
+qtool:ServiceCorr-purposeCharter a sh:PropertyShape ;
+    sh:path odrl:hasPolicy ;
+    sh:class qtool:PurposeLimitationCharter ;
+    sh:minCount 1 .
+
+qtool:ServiceCorr-associatedAgent a sh:PropertyShape ;
+    sh:path prov:wasAssociatedWith ;
+    sh:minCount 1 .
+
+qtool:AdversarialProvocationGuardShape a sh:NodeShape ;
+    sh:property qtool:AdversarialProvocationGuard-prop .
+
+qtool:AdversarialProvocationGuard-prop a sh:PropertyShape ;
+    sh:path qtool:employsAdversarialProvocationElicitation ;
+    sh:minCount 1 ;
+    sh:hasValue true .
+
+# 6. Spatial Lens Serene Hospitality & 1-Click Escape Guardrail
+qdb:SpatialLensAccessibilityShape a sh:NodeShape ;
+    sh:targetClass qdb:SpatialLens ;
+    sh:property qdb:SpatialLens-fiduciary ;
+    sh:property qdb:SpatialLens-sensorySafetyMode ;
+    sh:property qdb:SpatialLens-fallbackLens ;
+    sh:message "A SpatialLens MUST be governed by a webizen:InformaticsFiduciary, default to serene-hospitality-default, and preserve 1-click escape to PageLens and MapLens."@en .
+
+qdb:SpatialLens-fiduciary a sh:PropertyShape ;
+    sh:path qdb:governedByFiduciary ;
+    sh:class webizen:InformaticsFiduciary ;
+    sh:minCount 1 .
+
+qdb:SpatialLens-sensorySafetyMode a sh:PropertyShape ;
+    sh:path qdb:sensorySafetyMode ;
+    sh:in "serene-hospitality-default" , "gentle-contemplative" , "intergenerational-high-clarity" , "research-full-telemetry" ;
+    sh:minCount 1 .
+
+qdb:SpatialLens-fallbackLens a sh:PropertyShape ;
+    sh:path qdb:providesFallbackLens ;
+    sh:hasValue "PageLens_and_MapLens" ;
+    sh:minCount 1 .

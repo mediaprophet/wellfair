@@ -9,6 +9,7 @@ pub mod biophysical_rppg_telehealth;
 pub mod civics_au_human_rights_observatory;
 pub mod custody_lifecycle;
 pub mod evidentiary_cold_archiver_qar;
+pub mod fiduciary;
 pub mod fiduciary_directory;
 pub mod household_vps;
 pub mod live_call_verification;
