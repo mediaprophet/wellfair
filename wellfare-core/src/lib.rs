@@ -1,4 +1,5 @@
 pub mod fiduciary;
+pub mod fiscal_assistant;
 pub mod models;
 pub mod parser;
 pub mod rdf;
